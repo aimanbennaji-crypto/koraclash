@@ -1,5 +1,5 @@
-const CACHE_NAME = 'legendsclash-v10-static-202612';
-const DATA_CACHE = 'legendsclash-v10-data-202612';
+const CACHE_NAME = 'legendsclash-v11-static-202612';
+const DATA_CACHE = 'legendsclash-v11-data-202612';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const STATIC_ASSETS = [
   './assets/icon-maskable.svg'
 ];
 const DATA_FILES = [
+  '/data/config.json',
   '/data/stats.json',
   '/data/weekly.json',
   '/data/profiles.json',
@@ -36,7 +37,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.startsWith('/api/')) {
+  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/admin')) {
     event.respondWith(fetch(req));
     return;
   }

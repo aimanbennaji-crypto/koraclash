@@ -1,16 +1,21 @@
 /**
  * Legends Clash v10 — Cloudflare Pages Function: /api/live
- * Proxies API-Football strictly server-side using env.API_FOOTBALL_KEY
- * with Cloudflare Edge Cache API TTL = 210 seconds (3.5 minutes), so
- * thousands of concurrent visitors share ONE single upstream API call.
+ * Dual-provider API-Football proxy (server-side only) with Cloudflare Edge Cache
+ * TTL = 210 seconds (3.5 minutes) so concurrent visitors share ONE upstream call.
+ *
+ * Provider selection:
+ * - If env.API_FOOTBALL_PROVIDER === "rapidapi" (and env.RAPIDAPI_KEY is set), uses RapidAPI.
+ * - Else if env.API_FOOTBALL_KEY is set, uses direct api-sports.io.
+ * - Else if env.RAPIDAPI_KEY is set, uses RapidAPI automatically.
+ * - Else falls back cleanly to static /data/matches.json (zero fake LIVE matches).
  *
  * Security hardening (v10):
  * - Restricts `date` query parameter to ±1 day from UTC today (prevents quota churn).
  * - Adds AbortController 8s timeout on upstream fetch().
- * - Falls back cleanly to static /data/matches.json with zero fake LIVE matches.
  */
 const EDGE_CACHE_TTL_SECONDS = 210; // 3.5 min (within 180–240s target)
 const UPSTREAM_TIMEOUT_MS = 8000;
+const RAPIDAPI_HOST = "api-football-v1.p.rapidapi.com";
 
 function mapStatus(shortCode) {
   const liveSet = new Set(["1H", "HT", "2H", "ET", "BT", "P", "LIVE", "INT"]);
@@ -29,6 +34,47 @@ function resolveAllowedDate(dateParam) {
   const todayUtc = new Date(`${todayStr}T00:00:00Z`);
   const diffDays = Math.abs((candidate.getTime() - todayUtc.getTime()) / 86400000);
   return diffDays <= 1 ? dateParam : todayStr;
+}
+
+function resolveProviderConfig(env, dateStr) {
+  const providerHint = String(env.API_FOOTBALL_PROVIDER || "").trim().toLowerCase();
+  const directKey = String(env.API_FOOTBALL_KEY || "").trim();
+  const rapidKey = String(env.RAPIDAPI_KEY || "").trim();
+  const encodedDate = encodeURIComponent(dateStr);
+
+  if (providerHint === "rapidapi" && rapidKey) {
+    return {
+      provider: "rapidapi",
+      url: `https://${RAPIDAPI_HOST}/v3/fixtures?date=${encodedDate}`,
+      headers: {
+        "x-rapidapi-key": rapidKey,
+        "x-rapidapi-host": RAPIDAPI_HOST,
+        "Accept": "application/json"
+      }
+    };
+  }
+  if (directKey) {
+    return {
+      provider: "api-sports",
+      url: `https://v3.football.api-sports.io/fixtures?date=${encodedDate}`,
+      headers: {
+        "x-apisports-key": directKey,
+        "Accept": "application/json"
+      }
+    };
+  }
+  if (rapidKey) {
+    return {
+      provider: "rapidapi",
+      url: `https://${RAPIDAPI_HOST}/v3/fixtures?date=${encodedDate}`,
+      headers: {
+        "x-rapidapi-key": rapidKey,
+        "x-rapidapi-host": RAPIDAPI_HOST,
+        "Accept": "application/json"
+      }
+    };
+  }
+  return null;
 }
 
 function normalizeFixtures(fixtures) {
@@ -102,9 +148,9 @@ export async function onRequestGet(context) {
     return new Response(cached.body, { status: cached.status, headers });
   }
 
-  // 2. Graceful fallback if secret API_FOOTBALL_KEY is not configured
-  const apiKey = env.API_FOOTBALL_KEY;
-  if (!apiKey) {
+  // 2. Graceful fallback if neither API_FOOTBALL_KEY nor RAPIDAPI_KEY is configured
+  const providerCfg = resolveProviderConfig(env, today);
+  if (!providerCfg) {
     const body = await fallbackMatches(env, request, "missing_api_key");
     return new Response(JSON.stringify(body), {
       status: 200,
@@ -117,20 +163,14 @@ export async function onRequestGet(context) {
     });
   }
 
-  // 3. Single upstream API-Football call with 8s timeout shared across visitors for 3.5 min
+  // 3. Single upstream call with 8s timeout shared across visitors for 3.5 min
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), UPSTREAM_TIMEOUT_MS);
   try {
-    const upstream = await fetch(
-      `https://v3.football.api-sports.io/fixtures?date=${encodeURIComponent(today)}`,
-      {
-        headers: {
-          "x-apisports-key": apiKey,
-          "Accept": "application/json"
-        },
-        signal: controller.signal
-      }
-    );
+    const upstream = await fetch(providerCfg.url, {
+      headers: providerCfg.headers,
+      signal: controller.signal
+    });
 
     if (!upstream.ok) {
       throw new Error(`upstream_${upstream.status}`);
@@ -140,6 +180,7 @@ export async function onRequestGet(context) {
     const matches = normalizeFixtures(json?.response || []);
     const payload = {
       source: "api-football-live",
+      provider: providerCfg.provider,
       date: today,
       ttlSeconds: EDGE_CACHE_TTL_SECONDS,
       updatedAt: new Date().toISOString(),

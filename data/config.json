@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "11.0",
+  "updatedAt": "2026-12-21T22:00:00Z",
+  "brand": {
+    "nameEn": "Legends Clash",
+    "nameAr": "ليجندز كلاش",
+    "taglineEn": "Interactive Football Legends & Rivalry Hub",
+    "taglineAr": "منصة مقارنات أساطير وأندية كرة القدم التفاعلية"
+  },
+  "menus": {
+    "players": { "visible": true, "labelEn": "Players", "labelAr": "مقارنة لاعبين" },
+    "clubs": { "visible": true, "labelEn": "Clubs", "labelAr": "مقارنة أندية" },
+    "matches": { "visible": true, "labelEn": "Today's Matches", "labelAr": "مباريات اليوم" },
+    "vision": { "visible": true, "labelEn": "Our Vision", "labelAr": "رؤيتنا" },
+    "advertise": { "visible": true, "labelEn": "Advertise", "labelAr": "أعلن معنا" },
+    "kora": { "visible": true, "labelEn": "kora Points", "labelAr": "نقاط kora" },
+    "thirdPlayerButton": { "visible": true, "labelEn": "+ Add 3rd Player", "labelAr": "+ إضافة لاعب ثالث" },
+    "poll": { "visible": true, "labelEn": "Debate Poll", "labelAr": "تصويت الجماهير" },
+    "guess": { "visible": true, "labelEn": "Daily Guess", "labelAr": "تحدي اليوم" },
+    "trivia": { "visible": true, "labelEn": "Weekly Trivia", "labelAr": "سؤال الأسبوع" },
+    "debateCard": { "visible": true, "labelEn": "Debate Card", "labelAr": "بطاقة المقارنة" },
+    "leaderboard": { "visible": true, "labelEn": "kora Leaderboard", "labelAr": "متصدرو kora" }
+  },
+  "vision": {
+    "titleEn": "Our Vision at Legends Clash",
+    "titleAr": "رؤيتنا في ليجندز كلاش",
+    "bodyEn": "We launched with one clear global ambition: to make Legends Clash the #1 reference for sports data and comparisons that the world will talk about one day. Join us in our first steps — beginnings happen only once, and our date with the top is close.",
+    "bodyAr": "انطلقنا بطموح عالمي واضح: أن تصبح ليجندز كلاش المرجع الأول للمعلومات والمقارنات الرياضية التي سيتحدث عنها العالم يوما ما. انضم إلينا في خطواتنا الأولى؛ فالبدايات هي التي لا تتكرر، وموعدنا مع القمة قريب.",
+    "sublineEn": "Our goal is #1 globally in sports numbers. Be part of the beginning — don't just watch when we arrive.",
+    "sublineAr": "هدفنا الأول عالمياً في عالم الأرقام الرياضية. كن جزءاً من البداية، ولا تكتفِ بالمشاهدة عندما نصل.",
+    "footnoteEn": "kora points are free non-monetary loyalty and competition points inside the platform with no current cash or crypto value, used only for monthly draws and seasonal competitions.",
+    "footnoteAr": "تُعد نقاط kora نقاط ولاء ومنافسة مجانية داخل المنصة بلا قيمة نقدية أو رقمية حالياً، ومخصصة للسحوبات الشهرية والمنافسات الموسمية فقط."
+  },
+  "contact": {
+    "adsEmail": "ads@legendsclash.com",
+    "supportEmail": "support@legendsclash.com",
+    "xUrl": "",
+    "instagramUrl": "",
+    "youtubeUrl": "",
+    "tiktokUrl": ""
+  },
+  "ads": [
+    {
+      "id": "sponsor-top-default",
+      "enabled": true,
+      "placement": "top_ticker",
+      "badgeEn": "Sponsor",
+      "badgeAr": "إعلان مميز",
+      "labelEn": "Top Banner",
+      "labelAr": "الشريط العلوي",
+      "textEn": "Your brand here in front of passionate football fans comparing legends and clubs daily.",
+      "textAr": "ضع علامتك التجارية هنا أمام جماهير كرة القدم الشغوفة يومياً.",
+      "url": ""
+    },
+    {
+      "id": "sponsor-mid-default",
+      "enabled": true,
+      "placement": "mid_banner",
+      "badgeEn": "Sponsor",
+      "badgeAr": "شريك مميز",
+      "labelEn": "Mid Banner",
+      "labelAr": "البانر الأوسط",
+      "textEn": "Sponsor the Weekly Trivia & Rivalry Debates across Arabic and English audiences.",
+      "textAr": "راعِ سؤال الأسبوع وتحديات المقارنة أمام جمهور عربي وعالمي.",
+      "url": ""
+    },
+    {
+      "id": "sponsor-footer-default",
+      "enabled": true,
+      "placement": "footer_banner",
+      "badgeEn": "Sponsor",
+      "badgeAr": "إعلان",
+      "labelEn": "Footer Banner",
+      "labelAr": "بانر التذييل",
+      "textEn": "Partner with Legends Clash — affordable direct sponsorships for sports brands.",
+      "textAr": "أعلن مع ليجندز كلاش — رعايات مباشرة بأسعار مرنة للعلامات الرياضية.",
+      "url": ""
+    },
+    {
+      "id": "sponsor-clubs-default",
+      "enabled": false,
+      "placement": "clubs_banner",
+      "badgeEn": "Club Partner",
+      "badgeAr": "شريك الأندية",
+      "labelEn": "Clubs Mode Banner",
+      "labelAr": "بانر مقارنة الأندية",
+      "textEn": "Featured jersey & club analytics partner slot (visible in Clubs mode).",
+      "textAr": "مساحة إعلانية مخصصة لوضع مقارنة الأندية ومتاجر القمصان.",
+      "url": ""
+    }
+  ]
+}

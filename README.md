@@ -115,3 +115,12 @@ Keep `manifest.json`, `sw.js`, and `assets/icon*.svg` as-is — the exact same r
 - `ads@legendsclash.com` is a placeholder contact address — replace it once your custom domain is registered.
 - When binding Cloudflare D1 (`env.DB`), set random 32-byte secrets for `KORA_SALT`, `TRIVIA_SALT`, and `VOTE_SALT` (endpoints fail closed without them).
 - `POST /api/kora` enforces a server-side auth gate (`401`) whenever `env.DB` is bound and `REQUIRE_AUTH_FOR_KORA !== "false"`. Verify Google ID tokens via Google JWKS before enabling production point writes.
+
+## Dual-Provider Live API Setup (Direct or RapidAPI)
+- Add **either** `API_FOOTBALL_KEY` (direct `api-sports.io`) **or** `RAPIDAPI_KEY` (RapidAPI `api-football-v1.p.rapidapi.com`) as a secret in **Cloudflare Pages** (for `/api/live`) and **GitHub Actions** (for daily `data/stats.json` refreshes).
+- If both are set, direct `api-sports.io` is used by default unless you set `API_FOOTBALL_PROVIDER=rapidapi`.
+
+## Admin Panel (`/admin`) & `data/config.json` (v11)
+- Open `/admin` (`admin.html`) to edit **menus/section visibility**, **brand & Vision texts**, **contact/social links**, and **ad placements** (`top_ticker`, `mid_banner`, `footer_banner`, `clubs_banner`).
+- **No GitHub tokens in the browser:** export `config.json` with **Download config.json** (or **Copy JSON**), replace `data/config.json` in your repo, and push normally. Use **Preview Locally** to test changes in your own browser before publishing.
+- **Secure `/admin*` for free with Cloudflare Zero Trust Access:** Cloudflare Dashboard → **Zero Trust** → **Access** → **Applications** → **Add an application (Self-hosted)** → domain `legendsclash.com/admin*` → allow only your email (with 2FA/OTP). Free up to 50 users.

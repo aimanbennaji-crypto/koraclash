@@ -4,9 +4,13 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), interest-cohort=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
-  # Note: 'unsafe-inline' is intentionally kept while app logic stays in a single inline <script> inside index.html.
-  # Move JS to an external /app.js file before removing 'unsafe-inline'.
+  # Note: 'unsafe-inline' is intentionally kept while app logic stays in a single inline <script> inside index.html/admin.html.
+  # Move JS to external files before removing 'unsafe-inline'.
   Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://accounts.google.com; frame-src https://accounts.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' mailto:;
+
+/admin*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
 
 /data/*.json
   Cache-Control: public, max-age=300, stale-while-revalidate=86400

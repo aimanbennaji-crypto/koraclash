@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Legends Clash — Config Admin</title>
+  <style>
+    :root {
+      --bg: #070d1c;
+      --card: #0f172a;
+      --card-alt: #131f38;
+      --border: rgba(148, 163, 184, 0.22);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #6366f1;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --danger: #f43f5e;
+      --input-bg: #0b1224;
+    }
+    body.light {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --card-alt: #f8fafc;
+      --border: rgba(15, 23, 42, 0.14);
+      --text: #0f172a;
+      --muted: #475569;
+      --input-bg: #f8fafc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 20px 16px 60px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      flex-wrap: wrap; padding: 14px 18px; border-radius: 16px;
+      background: var(--card); border: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand h1 { margin: 0; font-size: 18px; font-weight: 900; }
+    .brand small { display: block; color: var(--muted); font-size: 12px; }
+    .top-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      padding: 8px 14px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--card-alt); color: var(--text); font-weight: 700; font-size: 13px;
+      cursor: pointer; font-family: inherit; transition: opacity .15s, transform .1s;
+    }
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn.primary { background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff; border: none; }
+    .btn.ok { background: var(--ok); color: #052e16; border: none; }
+    .btn.warn { background: var(--warn); color: #451a03; border: none; }
+    .btn.danger { background: rgba(244, 63, 94, 0.16); color: #fb7185; border-color: rgba(244, 63, 94, 0.45); }
+    .banner {
+      padding: 12px 16px; border-radius: 14px; margin-bottom: 16px;
+      background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.4);
+      font-size: 13px; color: var(--text);
+    }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .tab-btn {
+      padding: 9px 16px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted); font-weight: 800; font-size: 13px; cursor: pointer;
+    }
+    .tab-btn.active { background: var(--accent); color: #051626; border-color: transparent; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 18px; margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 16px; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 720px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+    label { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+    input[type="text"], input[type="email"], input[type="url"], select, textarea {
+      width: 100%; padding: 9px 11px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--input-bg);
+      color: var(--text); font-family: inherit; font-size: 13px;
+    }
+    textarea { min-height: 76px; resize: vertical; }
+    .menu-row {
+      display: grid; grid-template-columns: 180px 1fr 1fr; gap: 10px; align-items: center;
+      padding: 10px; border-radius: 12px; background: var(--card-alt);
+      border: 1px solid var(--border); margin-bottom: 8px;
+    }
+    @media (max-width: 720px) { .menu-row { grid-template-columns: 1fr; } }
+    .check-lbl { display: flex; align-items: center; gap: 8px; color: var(--text); font-size: 13px; font-weight: 700; cursor: pointer; margin: 0; }
+    .ad-card {
+      padding: 14px; border-radius: 14px; background: var(--card-alt);
+      border: 1px solid var(--border); margin-bottom: 12px;
+    }
+    .ad-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+    .action-bar {
+      position: sticky; bottom: 12px; z-index: 20;
+      display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      padding: 12px 16px; border-radius: 16px;
+      background: var(--card); border: 1px solid var(--border);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .status { font-size: 12px; color: var(--muted); font-weight: 700; }
+    .toast {
+      position: fixed; top: 18px; right: 18px; z-index: 100;
+      padding: 10px 16px; border-radius: 12px; background: #0f172a; color: #f8fafc;
+      border: 1px solid var(--accent); font-size: 13px; font-weight: 700;
+      display: none; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+    }
+    .toast.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span style="font-size:24px;">⚙️</span>
+        <div>
+          <h1 id="titleTxt">Legends Clash — Config Admin</h1>
+          <small id="subTxt">Safe static editor for data/config.json (no GitHub tokens in browser)</small>
+        </div>
+      </div>
+      <div class="top-actions">
+        <a class="btn" href="./" id="backHomeBtn">← Back to Site</a>
+        <button type="button" class="btn" id="langBtn">العربية</button>
+        <button type="button" class="btn" id="themeBtn">☀️ Light</button>
+      </div>
+    </header>
+
+    <div class="banner" id="secBanner">
+      <strong>🔒 Security Notice:</strong> Protect <code>/admin*</code> with <strong>Cloudflare Access (Zero Trust)</strong> before public launch (free up to 50 users, email + 2FA). This panel stores <strong>no passwords, API keys, or GitHub tokens</strong> in the browser — download <code>config.json</code> and commit it to <code>data/config.json</code> to publish changes safely.
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="menus" id="tabMenusBtn">Menus &amp; Sections</button>
+      <button type="button" class="tab-btn" data-tab="brand" id="tabBrandBtn">Brand &amp; Vision</button>
+      <button type="button" class="tab-btn" data-tab="contact" id="tabContactBtn">Contact &amp; Social</button>
+      <button type="button" class="tab-btn" data-tab="ads" id="tabAdsBtn">Ads &amp; Placements</button>
+    </div>
+
+    <section class="card panel active" id="panel-menus">
+      <h2 id="menusHeading">Menus &amp; Section Visibility</h2>
+      <div id="menusList"></div>
+    </section>
+
+    <section class="card panel" id="panel-brand">
+      <h2 id="brandHeading">Brand &amp; Vision Texts</h2>
+      <div class="grid-2" style="margin-bottom:14px;">
+        <div><label for="brandNameEn">Brand Name (EN)</label><input type="text" id="brandNameEn" /></div>
+        <div><label for="brandNameAr">Brand Name (AR)</label><input type="text" id="brandNameAr" dir="rtl" /></div>
+        <div><label for="brandTagEn">Tagline (EN)</label><input type="text" id="brandTagEn" /></div>
+        <div><label for="brandTagAr">Tagline (AR)</label><input type="text" id="brandTagAr" dir="rtl" /></div>
+      </div>
+      <div class="grid-2">
+        <div><label for="visionTitleEn">Vision Title (EN)</label><input type="text" id="visionTitleEn" /></div>
+        <div><label for="visionTitleAr">Vision Title (AR)</label><input type="text" id="visionTitleAr" dir="rtl" /></div>
+        <div><label for="visionBodyEn">Vision Body (EN)</label><textarea id="visionBodyEn"></textarea></div>
+        <div><label for="visionBodyAr">Vision Body (AR)</label><textarea id="visionBodyAr" dir="rtl"></textarea></div>
+        <div><label for="visionSubEn">Vision Sub-line (EN)</label><textarea id="visionSubEn"></textarea></div>
+        <div><label for="visionSubAr">Vision Sub-line (AR)</label><textarea id="visionSubAr" dir="rtl"></textarea></div>
+        <div><label for="visionFootEn">kora Footnote (EN)</label><textarea id="visionFootEn"></textarea></div>
+        <div><label for="visionFootAr">kora Footnote (AR)</label><textarea id="visionFootAr" dir="rtl"></textarea></div>
+      </div>
+    </section>
+
+    <section class="card panel" id="panel-contact">
+      <h2 id="contactHeading">Contact &amp; Social Links</h2>
+      <div class="grid-2">
+        <div><label for="adsEmail">Ads Email</label><input type="email" id="adsEmail" /></div>
+        <div><label for="supportEmail">Support Email</label><input type="email" id="supportEmail" /></div>
+        <div><label for="xUrl">X / Twitter URL</label><input type="url" id="xUrl" placeholder="https://x.com/..." /></div>
+        <div><label for="instagramUrl">Instagram URL</label><input type="url" id="instagramUrl" placeholder="https://instagram.com/..." /></div>
+        <div><label for="youtubeUrl">YouTube URL</label><input type="url" id="youtubeUrl" placeholder="https://youtube.com/..." /></div>
+        <div><label for="tiktokUrl">TikTok URL</label><input type="url" id="tiktokUrl" placeholder="https://tiktok.com/..." /></div>
+      </div>
+    </section>
+
+    <section class="card panel" id="panel-ads">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
+        <h2 style="margin:0;" id="adsHeading">Ads &amp; Sponsor Placements</h2>
+        <button type="button" class="btn primary" id="addAdBtn">+ Add Ad Slot</button>
+      </div>
+      <div id="adsList"></div>
+    </section>
+
+    <div class="action-bar">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <input type="file" id="importFileInput" accept=".json,application/json" style="display:none;" />
+        <button type="button" class="btn" id="importBtn">Import config.json</button>
+        <button type="button" class="btn warn" id="previewBtn">Preview Locally</button>
+        <button type="button" class="btn danger" id="clearPreviewBtn">Clear Preview</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <span class="status" id="statusTxt">Ready</span>
+        <button type="button" class="btn" id="copyJsonBtn">Copy JSON</button>
+        <button type="button" class="btn ok" id="downloadJsonBtn">Download config.json</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    const PREVIEW_KEY = 'lc_config_preview_v11';
+    const PLACEMENTS = ['top_ticker', 'mid_banner', 'footer_banner', 'clubs_banner'];
+    const DEFAULT_CONFIG = {
+      schemaVersion: '11.0',
+      updatedAt: new Date().toISOString(),
+      brand: {
+        nameEn: 'Legends Clash', nameAr: 'ليجندز كلاش',
+        taglineEn: 'Interactive Football Legends & Rivalry Hub',
+        taglineAr: 'منصة مقارنات أساطير وأندية كرة القدم التفاعلية'
+      },
+      menus: {
+        players: { visible: true, labelEn: 'Players', labelAr: 'مقارنة لاعبين' },
+        clubs: { visible: true, labelEn: 'Clubs', labelAr: 'مقارنة أندية' },
+        matches: { visible: true, labelEn: "Today's Matches", labelAr: 'مباريات اليوم' },
+        vision: { visible: true, labelEn: 'Our Vision', labelAr: 'رؤيتنا' },
+        advertise: { visible: true, labelEn: 'Advertise', labelAr: 'أعلن معنا' },
+        kora: { visible: true, labelEn: 'kora Points', labelAr: 'نقاط kora' },
+        thirdPlayerButton: { visible: true, labelEn: '+ Add 3rd Player', labelAr: '+ إضافة لاعب ثالث' },
+        poll: { visible: true, labelEn: 'Debate Poll', labelAr: 'تصويت الجماهير' },
+        guess: { visible: true, labelEn: 'Daily Guess', labelAr: 'تحدي اليوم' },
+        trivia: { visible: true, labelEn: 'Weekly Trivia', labelAr: 'سؤال الأسبوع' },
+        debateCard: { visible: true, labelEn: 'Debate Card', labelAr: 'بطاقة المقارنة' },
+        leaderboard: { visible: true, labelEn: 'kora Leaderboard', labelAr: 'متصدرو kora' }
+      },
+      vision: {
+        titleEn: 'Our Vision at Legends Clash',
+        titleAr: 'رؤيتنا في ليجندز كلاش',
+        bodyEn: 'We launched with one clear global ambition: to make Legends Clash the #1 reference for sports data and comparisons that the world will talk about one day. Join us in our first steps — beginnings happen only once, and our date with the top is close.',
+        bodyAr: 'انطلقنا بطموح عالمي واضح: أن تصبح ليجندز كلاش المرجع الأول للمعلومات والمقارنات الرياضية التي سيتحدث عنها العالم يوما ما. انضم إلينا في خطواتنا الأولى؛ فالبدايات هي التي لا تتكرر، وموعدنا مع القمة قريب.',
+        sublineEn: "Our goal is #1 globally in sports numbers. Be part of the beginning — don't just watch when we arrive.",
+        sublineAr: 'هدفنا الأول عالمياً في عالم الأرقام الرياضية. كن جزءاً من البداية، ولا تكتفِ بالمشاهدة عندما نصل.',
+        footnoteEn: 'kora points are free non-monetary loyalty and competition points inside the platform with no current cash or crypto value, used only for monthly draws and seasonal competitions.',
+        footnoteAr: 'تُعد نقاط kora نقاط ولاء ومنافسة مجانية داخل المنصة بلا قيمة نقدية أو رقمية حالياً، ومخصصة للسحوبات الشهرية والمنافسات الموسمية فقط.'
+      },
+      contact: {
+        adsEmail: 'ads@legendsclash.com',
+        supportEmail: 'support@legendsclash.com',
+        xUrl: '', instagramUrl: '', youtubeUrl: '', tiktokUrl: ''
+      },
+      ads: []
+    };
+
+    let lang = 'en';
+    let config = structuredCloneSafe(DEFAULT_CONFIG);
+
+    function structuredCloneSafe(obj) {
+      return JSON.parse(JSON.stringify(obj));
+    }
+    function isSafeHttpUrl(val) {
+      const s = String(val || '').trim();
+      if (!s) return true;
+      try {
+        const u = new URL(s);
+        return u.protocol === 'https:' || u.protocol === 'http:';
+      } catch (_) {
+        return false;
+      }
+    }
+    function isValidEmail(val) {
+      const s = String(val || '').trim();
+      if (!s) return true;
+      return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s) && s.length <= 160;
+    }
+    function sanitizeString(val, max = 500) {
+      return String(val ?? '').slice(0, max);
+    }
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2600);
+    }
+    function setStatus(msg) {
+      const el = document.getElementById('statusTxt');
+      if (el) el.textContent = msg;
+    }
+
+    function validateAndNormalize(raw) {
+      if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+        throw new Error('Config must be a JSON object');
+      }
+      const out = structuredCloneSafe(DEFAULT_CONFIG);
+      out.schemaVersion = sanitizeString(raw.schemaVersion || '11.0', 16);
+      out.updatedAt = new Date().toISOString();
+
+      if (raw.brand && typeof raw.brand === 'object') {
+        ['nameEn', 'nameAr', 'taglineEn', 'taglineAr'].forEach((k) => {
+          if (raw.brand[k] !== undefined) out.brand[k] = sanitizeString(raw.brand[k], 160);
+        });
+      }
+      if (raw.menus && typeof raw.menus === 'object') {
+        Object.keys(out.menus).forEach((k) => {
+          const item = raw.menus[k];
+          if (item && typeof item === 'object') {
+            out.menus[k] = {
+              visible: Boolean(item.visible),
+              labelEn: sanitizeString(item.labelEn ?? out.menus[k].labelEn, 80),
+              labelAr: sanitizeString(item.labelAr ?? out.menus[k].labelAr, 80)
+            };
+          }
+        });
+      }
+      if (raw.vision && typeof raw.vision === 'object') {
+        ['titleEn', 'titleAr', 'bodyEn', 'bodyAr', 'sublineEn', 'sublineAr', 'footnoteEn', 'footnoteAr'].forEach((k) => {
+          if (raw.vision[k] !== undefined) out.vision[k] = sanitizeString(raw.vision[k], 800);
+        });
+      }
+      if (raw.contact && typeof raw.contact === 'object') {
+        ['adsEmail', 'supportEmail'].forEach((k) => {
+          const em = sanitizeString(raw.contact[k] ?? out.contact[k], 160).trim();
+          if (!isValidEmail(em)) throw new Error(`Invalid email for ${k}`);
+          out.contact[k] = em;
+        });
+        ['xUrl', 'instagramUrl', 'youtubeUrl', 'tiktokUrl'].forEach((k) => {
+          const u = sanitizeString(raw.contact[k] ?? '', 300).trim();
+          if (!isSafeHttpUrl(u)) throw new Error(`Invalid URL for ${k} (http/https only)`);
+          out.contact[k] = u;
+        });
+      }
+      if (Array.isArray(raw.ads)) {
+        out.ads = raw.ads.slice(0, 40).map((ad, idx) => {
+          const url = sanitizeString(ad?.url || '', 300).trim();
+          if (!isSafeHttpUrl(url)) throw new Error(`Invalid URL on ad #${idx + 1} (http/https only)`);
+          const placement = PLACEMENTS.includes(ad?.placement) ? ad.placement : 'top_ticker';
+          return {
+            id: sanitizeString(ad?.id || `ad-${Date.now()}-${idx}`, 64).replace(/[^a-zA-Z0-9_\-]/g, '-'),
+            enabled: Boolean(ad?.enabled),
+            placement,
+            badgeEn: sanitizeString(ad?.badgeEn || 'Sponsor', 40),
+            badgeAr: sanitizeString(ad?.badgeAr || 'إعلان', 40),
+            labelEn: sanitizeString(ad?.labelEn || 'Ad Slot', 80),
+            labelAr: sanitizeString(ad?.labelAr || 'مساحة إعلانية', 80),
+            textEn: sanitizeString(ad?.textEn || '', 260),
+            textAr: sanitizeString(ad?.textAr || '', 260),
+            url
+          };
+        });
+      }
+      return out;
+    }
+
+    function renderMenus() {
+      const box = document.getElementById('menusList');
+      box.replaceChildren();
+      Object.entries(config.menus).forEach(([key, item]) => {
+        const row = document.createElement('div');
+        row.className = 'menu-row';
+
+        const chkWrap = document.createElement('label');
+        chkWrap.className = 'check-lbl';
+        const chk = document.createElement('input');
+        chk.type = 'checkbox';
+        chk.checked = Boolean(item.visible);
+        chk.addEventListener('change', () => { config.menus[key].visible = chk.checked; });
+        const keySpan = document.createElement('span');
+        keySpan.textContent = key;
+        chkWrap.append(chk, keySpan);
+
+        const enIn = document.createElement('input');
+        enIn.type = 'text';
+        enIn.value = item.labelEn || '';
+        enIn.placeholder = 'Label (EN)';
+        enIn.addEventListener('input', () => { config.menus[key].labelEn = enIn.value; });
+
+        const arIn = document.createElement('input');
+        arIn.type = 'text';
+        arIn.dir = 'rtl';
+        arIn.value = item.labelAr || '';
+        arIn.placeholder = 'التسمية (AR)';
+        arIn.addEventListener('input', () => { config.menus[key].labelAr = arIn.value; });
+
+        row.append(chkWrap, enIn, arIn);
+        box.appendChild(row);
+      });
+    }
+
+    function renderAds() {
+      const box = document.getElementById('adsList');
+      box.replaceChildren();
+      if (!config.ads.length) {
+        const empty = document.createElement('p');
+        empty.className = 'status';
+        empty.textContent = lang === 'ar' ? 'لا توجد إعلانات بعد. اضغط إضافة مساحة إعلانية.' : 'No ad slots yet. Click + Add Ad Slot.';
+        box.appendChild(empty);
+        return;
+      }
+      config.ads.forEach((ad, idx) => {
+        const card = document.createElement('div');
+        card.className = 'ad-card';
+
+        const head = document.createElement('div');
+        head.className = 'ad-head';
+
+        const enChkWrap = document.createElement('label');
+        enChkWrap.className = 'check-lbl';
+        const enChk = document.createElement('input');
+        enChk.type = 'checkbox';
+        enChk.checked = Boolean(ad.enabled);
+        enChk.addEventListener('change', () => { config.ads[idx].enabled = enChk.checked; });
+        const idSpan = document.createElement('span');
+        idSpan.textContent = `${lang === 'ar' ? 'مفعّل' : 'Enabled'} • ${ad.id}`;
+        enChkWrap.append(enChk, idSpan);
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'btn danger';
+        delBtn.textContent = lang === 'ar' ? 'حذف' : 'Delete';
+        delBtn.addEventListener('click', () => {
+          config.ads.splice(idx, 1);
+          renderAds();
+        });
+        head.append(enChkWrap, delBtn);
+
+        const row1 = document.createElement('div');
+        row1.className = 'grid-3';
+        row1.style.marginBottom = '10px';
+
+        const mkField = (lblText, type, value, onChange, dirVal) => {
+          const w = document.createElement('div');
+          const l = document.createElement('label');
+          l.textContent = lblText;
+          const inp = document.createElement('input');
+          inp.type = type;
+          inp.value = value || '';
+          if (dirVal) inp.dir = dirVal;
+          inp.addEventListener('input', () => onChange(inp.value));
+          w.append(l, inp);
+          return w;
+        };
+
+        const placeWrap = document.createElement('div');
+        const placeLbl = document.createElement('label');
+        placeLbl.textContent = lang === 'ar' ? 'مكان الظهور' : 'Placement';
+        const placeSel = document.createElement('select');
+        PLACEMENTS.forEach((p) => {
+          const o = document.createElement('option');
+          o.value = p;
+          o.textContent = p;
+          if (ad.placement === p) o.selected = true;
+          placeSel.appendChild(o);
+        });
+        placeSel.addEventListener('change', () => { config.ads[idx].placement = placeSel.value; });
+        placeWrap.append(placeLbl, placeSel);
+
+        row1.append(
+          placeWrap,
+          mkField('Badge (EN)', 'text', ad.badgeEn, (v) => { config.ads[idx].badgeEn = v; }),
+          mkField('Badge (AR)', 'text', ad.badgeAr, (v) => { config.ads[idx].badgeAr = v; }, 'rtl')
+        );
+
+        const row2 = document.createElement('div');
+        row2.className = 'grid-2';
+        row2.style.marginBottom = '10px';
+        row2.append(
+          mkField('Label (EN)', 'text', ad.labelEn, (v) => { config.ads[idx].labelEn = v; }),
+          mkField('Label (AR)', 'text', ad.labelAr, (v) => { config.ads[idx].labelAr = v; }, 'rtl'),
+          mkField('Ad Copy (EN)', 'text', ad.textEn, (v) => { config.ads[idx].textEn = v; }),
+          mkField('Ad Copy (AR)', 'text', ad.textAr, (v) => { config.ads[idx].textAr = v; }, 'rtl')
+        );
+
+        const row3 = document.createElement('div');
+        row3.append(mkField('Click URL (https:// only, optional)', 'url', ad.url, (v) => { config.ads[idx].url = v; }));
+
+        card.append(head, row1, row2, row3);
+        box.appendChild(card);
+      });
+    }
+
+    function populateForm() {
+      const bindVal = (id, get, set) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.value = get() || '';
+        el.oninput = () => set(el.value);
+      };
+      bindVal('brandNameEn', () => config.brand.nameEn, (v) => { config.brand.nameEn = v; });
+      bindVal('brandNameAr', () => config.brand.nameAr, (v) => { config.brand.nameAr = v; });
+      bindVal('brandTagEn', () => config.brand.taglineEn, (v) => { config.brand.taglineEn = v; });
+      bindVal('brandTagAr', () => config.brand.taglineAr, (v) => { config.brand.taglineAr = v; });
+
+      bindVal('visionTitleEn', () => config.vision.titleEn, (v) => { config.vision.titleEn = v; });
+      bindVal('visionTitleAr', () => config.vision.titleAr, (v) => { config.vision.titleAr = v; });
+      bindVal('visionBodyEn', () => config.vision.bodyEn, (v) => { config.vision.bodyEn = v; });
+      bindVal('visionBodyAr', () => config.vision.bodyAr, (v) => { config.vision.bodyAr = v; });
+      bindVal('visionSubEn', () => config.vision.sublineEn, (v) => { config.vision.sublineEn = v; });
+      bindVal('visionSubAr', () => config.vision.sublineAr, (v) => { config.vision.sublineAr = v; });
+      bindVal('visionFootEn', () => config.vision.footnoteEn, (v) => { config.vision.footnoteEn = v; });
+      bindVal('visionFootAr', () => config.vision.footnoteAr, (v) => { config.vision.footnoteAr = v; });
+
+      bindVal('adsEmail', () => config.contact.adsEmail, (v) => { config.contact.adsEmail = v; });
+      bindVal('supportEmail', () => config.contact.supportEmail, (v) => { config.contact.supportEmail = v; });
+      bindVal('xUrl', () => config.contact.xUrl, (v) => { config.contact.xUrl = v; });
+      bindVal('instagramUrl', () => config.contact.instagramUrl, (v) => { config.contact.instagramUrl = v; });
+      bindVal('youtubeUrl', () => config.contact.youtubeUrl, (v) => { config.contact.youtubeUrl = v; });
+      bindVal('tiktokUrl', () => config.contact.tiktokUrl, (v) => { config.contact.tiktokUrl = v; });
+
+      renderMenus();
+      renderAds();
+    }
+
+    function applyLang() {
+      const isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('langBtn').textContent = isAr ? 'English' : 'العربية';
+      document.getElementById('titleTxt').textContent = isAr ? 'ليجندز كلاش — لوحة الإعدادات' : 'Legends Clash — Config Admin';
+      document.getElementById('subTxt').textContent = isAr ? 'محرر آمن لملف data/config.json بدون مفاتيح GitHub في المتصفح' : 'Safe static editor for data/config.json (no GitHub tokens in browser)';
+      document.getElementById('backHomeBtn').textContent = isAr ? '← العودة للموقع' : '← Back to Site';
+      document.getElementById('tabMenusBtn').textContent = isAr ? 'القوائم والأقسام' : 'Menus & Sections';
+      document.getElementById('tabBrandBtn').textContent = isAr ? 'الهوية والرؤية' : 'Brand & Vision';
+      document.getElementById('tabContactBtn').textContent = isAr ? 'التواصل والشبكات' : 'Contact & Social';
+      document.getElementById('tabAdsBtn').textContent = isAr ? 'الإعلانات والأماكن' : 'Ads & Placements';
+      document.getElementById('addAdBtn').textContent = isAr ? '+ إضافة مساحة إعلانية' : '+ Add Ad Slot';
+      document.getElementById('importBtn').textContent = isAr ? 'استيراد config.json' : 'Import config.json';
+      document.getElementById('previewBtn').textContent = isAr ? 'معاينة محلية' : 'Preview Locally';
+      document.getElementById('clearPreviewBtn').textContent = isAr ? 'مسح المعاينة' : 'Clear Preview';
+      document.getElementById('copyJsonBtn').textContent = isAr ? 'نسخ JSON' : 'Copy JSON';
+      document.getElementById('downloadJsonBtn').textContent = isAr ? 'تنزيل config.json' : 'Download config.json';
+      renderAds();
+    }
+
+    function buildExportJson() {
+      const clean = validateAndNormalize(config);
+      return JSON.stringify(clean, null, 2) + '\n';
+    }
+
+    // Tabs
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+        document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === `panel-${target}`));
+      });
+    });
+
+    // Lang & theme
+    document.getElementById('langBtn').addEventListener('click', () => {
+      lang = lang === 'en' ? 'ar' : 'en';
+      applyLang();
+    });
+    document.getElementById('themeBtn').addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      document.getElementById('themeBtn').textContent = isLight ? '🌙 Dark' : '☀️ Light';
+    });
+
+    // Add Ad
+    document.getElementById('addAdBtn').addEventListener('click', () => {
+      config.ads.push({
+        id: `ad-${config.ads.length + 1}`,
+        enabled: true,
+        placement: 'top_ticker',
+        badgeEn: 'Sponsor',
+        badgeAr: 'إعلان',
+        labelEn: 'New Sponsor',
+        labelAr: 'راعٍ جديد',
+        textEn: 'Your promotional message here.',
+        textAr: 'رسالتك الإعلانية هنا.',
+        url: ''
+      });
+      renderAds();
+      toast('Added new ad slot');
+    });
+
+    // Import existing config.json via FileReader
+    document.getElementById('importBtn').addEventListener('click', () => {
+      document.getElementById('importFileInput').click();
+    });
+    document.getElementById('importFileInput').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || '{}'));
+          config = validateAndNormalize(parsed);
+          populateForm();
+          setStatus(`Imported ${file.name}`);
+          toast('config.json imported & validated');
+        } catch (err) {
+          toast(`Import error: ${err.message}`);
+          setStatus('Import failed');
+        }
+      };
+      reader.readAsText(file, 'utf-8');
+      e.target.value = '';
+    });
+
+    // Preview in local browser
+    document.getElementById('previewBtn').addEventListener('click', () => {
+      try {
+        const json = buildExportJson();
+        localStorage.setItem(PREVIEW_KEY, json);
+        setStatus('Preview active (this browser only)');
+        toast('Saved local preview! Open site to view.');
+      } catch (err) {
+        toast(`Validation error: ${err.message}`);
+      }
+    });
+    document.getElementById('clearPreviewBtn').addEventListener('click', () => {
+      localStorage.removeItem(PREVIEW_KEY);
+      setStatus('Local preview cleared');
+      toast('Preview cleared');
+    });
+
+    // Copy JSON
+    document.getElementById('copyJsonBtn').addEventListener('click', () => {
+      try {
+        const json = buildExportJson();
+        if (navigator.clipboard?.writeText) {
+          navigator.clipboard.writeText(json).then(() => toast('Copied config.json')).catch(() => toast('Copy failed'));
+        } else {
+          toast('Clipboard unavailable — use Download');
+        }
+      } catch (err) {
+        toast(`Validation error: ${err.message}`);
+      }
+    });
+
+    // Download config.json
+    document.getElementById('downloadJsonBtn').addEventListener('click', () => {
+      try {
+        const json = buildExportJson();
+        const blob = new Blob([json], { type: 'application/json;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'config.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        setStatus('Downloaded config.json');
+        toast('Downloaded config.json — commit to data/config.json');
+      } catch (err) {
+        toast(`Validation error: ${err.message}`);
+      }
+    });
+
+    // Boot: load preview if present, else fetch ./data/config.json
+    async function boot() {
+      try {
+        const previewRaw = localStorage.getItem(PREVIEW_KEY);
+        if (previewRaw) {
+          config = validateAndNormalize(JSON.parse(previewRaw));
+          setStatus('Loaded local preview override');
+        } else if (/^https?:/.test(location.protocol)) {
+          const res = await fetch('./data/config.json', { cache: 'no-cache' });
+          if (res.ok) {
+            config = validateAndNormalize(await res.json());
+            setStatus('Loaded ./data/config.json');
+          }
+        }
+      } catch (_) {
+        setStatus('Using built-in defaults');
+      }
+      applyLang();
+      populateForm();
+    }
+
+    // Expose safe hook for Node VM automated testing
+    window.LC_ADMIN = {
+      getConfig: () => structuredCloneSafe(config),
+      validateAndNormalize,
+      buildExportJson,
+      setConfig: (raw) => { config = validateAndNormalize(raw); populateForm(); }
+    };
+
+    boot();
+  })();
+  </script>
+</body>
+</html>

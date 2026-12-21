@@ -2285,6 +2285,11 @@
       </div>
     </section>
 
+    <div id="clubsBannerSlot" class="sponsor-slot" style="display:none;margin:10px 0;">
+      <span class="sponsor-badge" id="spClubsBadge">Club Partner</span>
+      <span class="sponsor-text" id="spClubsText"></span>
+      <a class="sponsor-cta" id="spClubsCta" href="#" target="_blank" rel="noopener noreferrer">Learn More</a>
+    </div>
     <!-- Scope Bar -->
     <div class="scope-bar" id="scopeBar">
       <button type="button" class="scope-btn active" data-scope="allTime" id="scopeAllBtn">المسيرة الكاملة</button>
@@ -4727,6 +4732,165 @@
         if (el.nextElementSibling) el.nextElementSibling.style.display = 'inline';
       }
     }, true);
+
+    /* === v11 Config Loader & Dynamic Applier (data/config.json + lc_config_preview_v11) === */
+    const LC_CONFIG_PREVIEW_KEY = 'lc_config_preview_v11';
+    let LC_CONFIG = null;
+
+    function lcSafeToggle(el, show) {
+      if (!el) return;
+      el.style.display = show ? '' : 'none';
+    }
+
+    function lcApplyConfig(cfg) {
+      if (!cfg || typeof cfg !== 'object') return;
+      LC_CONFIG = cfg;
+      const isAr = state.lang === 'ar';
+
+      // Brand
+      if (cfg.brand) {
+        const bn = document.getElementById('brandName');
+        const bs = document.getElementById('brandSub');
+        if (bn) bn.textContent = isAr ? (cfg.brand.nameAr || bn.textContent) : (cfg.brand.nameEn || bn.textContent);
+        if (bs) bs.textContent = isAr ? (cfg.brand.taglineAr || bs.textContent) : (cfg.brand.taglineEn || bs.textContent);
+      }
+
+      // Menus & Section Visibility
+      if (cfg.menus && typeof cfg.menus === 'object') {
+        const m = cfg.menus;
+        const setTab = (btnId, lblId, entry) => {
+          if (!entry) return;
+          const btn = document.getElementById(btnId);
+          const lbl = document.getElementById(lblId);
+          lcSafeToggle(btn, entry.visible !== false);
+          if (lbl) lbl.textContent = isAr ? (entry.labelAr || lbl.textContent) : (entry.labelEn || lbl.textContent);
+        };
+        setTab('modePlayersBtn', 'modePlayersLbl', m.players);
+        setTab('modeClubsBtn', 'modeClubsLbl', m.clubs);
+        setTab('modeMatchesBtn', 'modeMatchesLbl', m.matches);
+        setTab('headerVisionBtn', 'headerVisionLbl', m.vision);
+        setTab('headerAdBtn', 'headerAdLbl', m.advertise);
+        if (m.kora) {
+          lcSafeToggle(document.getElementById('koraWalletPill'), m.kora.visible !== false);
+        }
+        if (m.thirdPlayerButton) {
+          const addBtn = document.getElementById('addThirdBtn');
+          if (addBtn) {
+            if (m.thirdPlayerButton.visible === false) addBtn.style.display = 'none';
+            else if (state.mode === 'players' && !state.thirdEnabled) addBtn.style.display = 'inline-flex';
+            addBtn.textContent = isAr ? (m.thirdPlayerButton.labelAr || '+ إضافة لاعب ثالث') : (m.thirdPlayerButton.labelEn || '+ Add 3rd Player');
+          }
+        }
+        const toggleCardOf = (innerId, visible) => {
+          const inner = document.getElementById(innerId);
+          if (!inner) return;
+          const sec = inner.closest ? inner.closest('section, .glass-card') : null;
+          lcSafeToggle(sec || inner, visible);
+        };
+        if (m.poll) toggleCardOf('pollBtnLeft', m.poll.visible !== false);
+        if (m.guess) toggleCardOf('guessChoices', m.guess.visible !== false);
+        if (m.trivia) toggleCardOf('triviaOptions', m.trivia.visible !== false);
+        if (m.debateCard) toggleCardOf('shareCanvas', m.debateCard.visible !== false);
+        if (m.leaderboard) toggleCardOf('koraLeaderboardBody', m.leaderboard.visible !== false);
+      }
+
+      // Vision Modal Text Overrides
+      if (cfg.vision) {
+        const vt = document.getElementById('visionModalTitle');
+        const vb = document.getElementById('visionModalBody');
+        const vs = document.getElementById('visionModalSub');
+        const vf = document.getElementById('visionModalFoot');
+        if (vt) vt.textContent = isAr ? (cfg.vision.titleAr || vt.textContent) : (cfg.vision.titleEn || vt.textContent);
+        if (vb) vb.textContent = isAr ? (cfg.vision.bodyAr || vb.textContent) : (cfg.vision.bodyEn || vb.textContent);
+        if (vs) vs.textContent = isAr ? (cfg.vision.sublineAr || vs.textContent) : (cfg.vision.sublineEn || vs.textContent);
+        if (vf) vf.textContent = isAr ? (cfg.vision.footnoteAr || vf.textContent) : (cfg.vision.footnoteEn || vf.textContent);
+      }
+
+      // Contact & Social Links
+      if (cfg.contact) {
+        const adsEm = String(cfg.contact.adsEmail || '').trim();
+        const mailEl = document.getElementById('adModalMailto');
+        if (mailEl && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(adsEm)) {
+          mailEl.href = `mailto:${adsEm}`;
+        }
+        const soc = document.getElementById('footerSocialLinks');
+        if (soc) {
+          const items = [
+            ['X', cfg.contact.xUrl],
+            ['Instagram', cfg.contact.instagramUrl],
+            ['YouTube', cfg.contact.youtubeUrl],
+            ['TikTok', cfg.contact.tiktokUrl]
+          ].map(([label, url]) => [label, safeUrl(url)]).filter(([, u]) => Boolean(u));
+          if (items.length) {
+            soc.style.display = 'flex';
+            soc.innerHTML = items.map(([label, u]) => `<a href="${escHtml(u)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent);text-decoration:none;">${escHtml(label)}</a>`).join('');
+          } else {
+            soc.style.display = 'none';
+            soc.innerHTML = '';
+          }
+        }
+      }
+
+      // Configurable Ad Slots per Placement
+      if (Array.isArray(cfg.ads)) {
+        const findSlot = (placement) => cfg.ads.find((a) => a && a.enabled && a.placement === placement) || null;
+        const applyAd = (wrapId, badgeId, textId, ctaId, placement, hideWhenNotClubs) => {
+          const wrap = document.getElementById(wrapId);
+          if (!wrap) return;
+          const ad = findSlot(placement);
+          if (!ad || (hideWhenNotClubs && state.mode !== 'clubs')) {
+            wrap.style.display = 'none';
+            return;
+          }
+          wrap.style.display = '';
+          const b = document.getElementById(badgeId);
+          const t = document.getElementById(textId);
+          const c = document.getElementById(ctaId);
+          if (b) b.textContent = isAr ? (ad.badgeAr || 'إعلان') : (ad.badgeEn || 'Sponsor');
+          if (t) t.textContent = isAr ? (ad.textAr || '') : (ad.textEn || '');
+          if (c) {
+            const u = safeUrl(ad.url || '');
+            if (u) {
+              c.href = u;
+              c.textContent = isAr ? (ad.labelAr || 'زيارة') : (ad.labelEn || 'Visit');
+              c.style.display = '';
+            } else {
+              c.href = '#';
+              c.textContent = isAr ? 'أعلن معنا' : 'Advertise';
+            }
+          }
+        };
+        applyAd('sponsorTop', 'spTopBadge', 'spTopText', 'spTopCta', 'top_ticker', false);
+        applyAd('sponsorMid', 'spMidBadge', 'spMidText', 'spMidCta', 'mid_banner', false);
+        applyAd('sponsorFooter', 'spFooterBadge', 'spFooterText', 'spFooterCta', 'footer_banner', false);
+        applyAd('clubsBannerSlot', 'spClubsBadge', 'spClubsText', 'spClubsCta', 'clubs_banner', true);
+      }
+    }
+
+    async function lcLoadConfig() {
+      try {
+        const previewRaw = localStorage.getItem(LC_CONFIG_PREVIEW_KEY);
+        if (previewRaw) {
+          lcApplyConfig(JSON.parse(previewRaw));
+          return;
+        }
+      } catch (_) {}
+      if (!/^https?:/.test(location.protocol)) return;
+      try {
+        const res = await fetch('./data/config.json', { cache: 'no-cache' });
+        if (res.ok) lcApplyConfig(await res.json());
+      } catch (_) {}
+    }
+
+    window.LC_APPLY_CONFIG = lcApplyConfig;
+    const _origRenderAllV10 = typeof renderAll === 'function' ? renderAll : null;
+    if (_origRenderAllV10) {
+      renderAll = function() {
+        _origRenderAllV10.apply(this, arguments);
+        if (LC_CONFIG) lcApplyConfig(LC_CONFIG);
+      };
+    }
+    lcLoadConfig();
 </script>
 
   <!-- kora Account & Activity Dashboard Modal (v7) -->
