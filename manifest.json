@@ -1,0 +1,31 @@
+{
+  "name": "Legends Clash — Football Legends & Rivalry Hub",
+  "short_name": "Legends Clash",
+  "description": "Compare active football stars, all-time legends (Pelé, Maradona, Zidane, R9, Ronaldinho, Cruyff), and global clubs.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050811",
+  "theme_color": "#0b1224",
+  "categories": [
+    "sports",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

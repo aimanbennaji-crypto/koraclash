@@ -1,0 +1,2236 @@
+{
+  "schemaVersion": 2,
+  "snapshot": {
+    "ar": "لقطة البيانات: ديسمبر 2026",
+    "en": "Data snapshot: Dec 2026",
+    "updatedAt": "2026-12-21T20:00:00Z"
+  },
+  "players": {
+    "messi": {
+      "id": "messi",
+      "initials": "LM",
+      "number": "#10",
+      "unlocked": true,
+      "era": "legend",
+      "nameAr": "ليونيل ميسي",
+      "nameEn": "Lionel Messi",
+      "countryAr": "الأرجنتين",
+      "countryEn": "Argentina",
+      "clubAr": "إنتر ميامي",
+      "clubEn": "Inter Miami",
+      "accent": "#38bdf8",
+      "accentDark": "#0369a1",
+      "rgb": "56, 189, 248",
+      "ballonDor": 8,
+      "trophies": 46,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 937,
+          "assists": 428,
+          "apps": 1187,
+          "hatTricks": 62,
+          "approx": false
+        },
+        "club": {
+          "goals": 811,
+          "assists": 361,
+          "apps": 979,
+          "hatTricks": 51,
+          "approx": false
+        },
+        "international": {
+          "goals": 126,
+          "assists": 67,
+          "apps": 208,
+          "hatTricks": 11,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 97,
+        "playmaking": 99,
+        "consistency": 98,
+        "bigGames": 98,
+        "trophies": 99,
+        "efficiency": 97
+      },
+      "friendly": {
+        "apps": 95,
+        "goals": 64,
+        "assists": 31,
+        "hatTricks": 4,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 91,
+          "playmaking": 95,
+          "consistency": 88,
+          "bigGames": 80,
+          "trophies": 60,
+          "efficiency": 94
+        }
+      },
+      "group": "active"
+    },
+    "ronaldo": {
+      "id": "ronaldo",
+      "initials": "CR",
+      "number": "#7",
+      "unlocked": true,
+      "era": "legend",
+      "nameAr": "كريستيانو رونالدو",
+      "nameEn": "Cristiano Ronaldo",
+      "countryAr": "البرتغال",
+      "countryEn": "Portugal",
+      "clubAr": "النصر السعودي",
+      "clubEn": "Al-Nassr",
+      "accent": "#f43f5e",
+      "accentDark": "#9f1239",
+      "rgb": "244, 63, 94",
+      "ballonDor": 5,
+      "trophies": 35,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 991,
+          "assists": 262,
+          "apps": 1350,
+          "hatTricks": 67,
+          "approx": false
+        },
+        "club": {
+          "goals": 845,
+          "assists": 225,
+          "apps": 1116,
+          "hatTricks": 57,
+          "approx": false
+        },
+        "international": {
+          "goals": 146,
+          "assists": 37,
+          "apps": 234,
+          "hatTricks": 10,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 99,
+        "playmaking": 84,
+        "consistency": 97,
+        "bigGames": 97,
+        "trophies": 92,
+        "efficiency": 91
+      },
+      "friendly": {
+        "apps": 112,
+        "goals": 58,
+        "assists": 18,
+        "hatTricks": 3,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 89,
+          "playmaking": 76,
+          "consistency": 86,
+          "bigGames": 78,
+          "trophies": 60,
+          "efficiency": 85
+        }
+      },
+      "group": "active"
+    },
+    "mbappe": {
+      "id": "mbappe",
+      "initials": "KM",
+      "number": "#9",
+      "unlocked": true,
+      "era": "modern",
+      "nameAr": "كيليان مبابي",
+      "nameEn": "Kylian Mbappé",
+      "countryAr": "فرنسا",
+      "countryEn": "France",
+      "clubAr": "ريال مدريد",
+      "clubEn": "Real Madrid",
+      "accent": "#a78bfa",
+      "accentDark": "#6d28d9",
+      "rgb": "167, 139, 250",
+      "ballonDor": 0,
+      "trophies": 20,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 468,
+          "assists": 155,
+          "apps": 578,
+          "hatTricks": 24,
+          "approx": true
+        },
+        "club": {
+          "goals": 401,
+          "assists": 120,
+          "apps": 476,
+          "hatTricks": 21,
+          "approx": true
+        },
+        "international": {
+          "goals": 67,
+          "assists": 35,
+          "apps": 102,
+          "hatTricks": 3,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 94,
+        "playmaking": 84,
+        "consistency": 90,
+        "bigGames": 95,
+        "trophies": 78,
+        "efficiency": 94
+      },
+      "friendly": {
+        "apps": 34,
+        "goals": 22,
+        "assists": 11,
+        "hatTricks": 1,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 88,
+          "playmaking": 82,
+          "consistency": 84,
+          "bigGames": 76,
+          "trophies": 55,
+          "efficiency": 90
+        }
+      },
+      "group": "active"
+    },
+    "haaland": {
+      "id": "haaland",
+      "initials": "EH",
+      "number": "#9",
+      "unlocked": true,
+      "era": "modern",
+      "nameAr": "إيرلينغ هالاند",
+      "nameEn": "Erling Haaland",
+      "countryAr": "النرويج",
+      "countryEn": "Norway",
+      "clubAr": "مانشستر سيتي",
+      "clubEn": "Manchester City",
+      "accent": "#2dd4bf",
+      "accentDark": "#0f766e",
+      "rgb": "45, 212, 191",
+      "ballonDor": 0,
+      "trophies": 11,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 355,
+          "assists": 65,
+          "apps": 408,
+          "hatTricks": 28,
+          "approx": true
+        },
+        "club": {
+          "goals": 302,
+          "assists": 58,
+          "apps": 357,
+          "hatTricks": 24,
+          "approx": true
+        },
+        "international": {
+          "goals": 53,
+          "assists": 7,
+          "apps": 51,
+          "hatTricks": 4,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 98,
+        "playmaking": 66,
+        "consistency": 92,
+        "bigGames": 84,
+        "trophies": 68,
+        "efficiency": 98
+      },
+      "friendly": {
+        "apps": 26,
+        "goals": 19,
+        "assists": 4,
+        "hatTricks": 2,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 93,
+          "playmaking": 68,
+          "consistency": 82,
+          "bigGames": 74,
+          "trophies": 55,
+          "efficiency": 92
+        }
+      },
+      "group": "active"
+    },
+    "yamal": {
+      "id": "yamal",
+      "initials": "LY",
+      "number": "#19",
+      "unlocked": true,
+      "era": "rising",
+      "nameAr": "لامين يامال",
+      "nameEn": "Lamine Yamal",
+      "countryAr": "إسبانيا",
+      "countryEn": "Spain",
+      "clubAr": "برشلونة",
+      "clubEn": "FC Barcelona",
+      "accent": "#fb923c",
+      "accentDark": "#c2410c",
+      "rgb": "251, 146, 60",
+      "ballonDor": 0,
+      "trophies": 5,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 42,
+          "assists": 56,
+          "apps": 155,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "club": {
+          "goals": 36,
+          "assists": 44,
+          "apps": 128,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "international": {
+          "goals": 6,
+          "assists": 12,
+          "apps": 27,
+          "hatTricks": 0,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 78,
+        "playmaking": 94,
+        "consistency": 84,
+        "bigGames": 88,
+        "trophies": 58,
+        "efficiency": 82
+      },
+      "friendly": {
+        "apps": 14,
+        "goals": 6,
+        "assists": 7,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 76,
+          "playmaking": 88,
+          "consistency": 80,
+          "bigGames": 72,
+          "trophies": 55,
+          "efficiency": 83
+        }
+      },
+      "group": "active"
+    },
+    "bellingham": {
+      "id": "bellingham",
+      "initials": "JB",
+      "number": "#5",
+      "unlocked": true,
+      "era": "rising",
+      "nameAr": "جود بيلينغهام",
+      "nameEn": "Jude Bellingham",
+      "countryAr": "إنجلترا",
+      "countryEn": "England",
+      "clubAr": "ريال مدريد",
+      "clubEn": "Real Madrid",
+      "accent": "#facc15",
+      "accentDark": "#a16207",
+      "rgb": "250, 204, 21",
+      "ballonDor": 0,
+      "trophies": 7,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 78,
+          "assists": 64,
+          "apps": 320,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "club": {
+          "goals": 66,
+          "assists": 52,
+          "apps": 266,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "international": {
+          "goals": 12,
+          "assists": 12,
+          "apps": 54,
+          "hatTricks": 0,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 82,
+        "playmaking": 86,
+        "consistency": 87,
+        "bigGames": 87,
+        "trophies": 62,
+        "efficiency": 78
+      },
+      "friendly": {
+        "apps": 22,
+        "goals": 8,
+        "assists": 6,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 78,
+          "playmaking": 84,
+          "consistency": 82,
+          "bigGames": 75,
+          "trophies": 55,
+          "efficiency": 80
+        }
+      },
+      "group": "active"
+    },
+    "zidane": {
+      "id": "zidane",
+      "initials": "ZZ",
+      "number": "#5",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "زين الدين زيدان",
+      "nameEn": "Zinedine Zidane",
+      "countryAr": "فرنسا",
+      "countryEn": "France",
+      "clubAr": "ريال مدريد / يوفنتوس",
+      "clubEn": "Real Madrid / Juventus",
+      "accent": "#60a5fa",
+      "accentDark": "#1d4ed8",
+      "rgb": "96, 165, 250",
+      "ballonDor": 1,
+      "trophies": 15,
+      "trophiesApprox": false,
+      "scopes": {
+        "allTime": {
+          "goals": 156,
+          "assists": 169,
+          "apps": 797,
+          "hatTricks": 1,
+          "approx": true
+        },
+        "club": {
+          "goals": 125,
+          "assists": 143,
+          "apps": 689,
+          "hatTricks": 1,
+          "approx": true
+        },
+        "international": {
+          "goals": 31,
+          "assists": 26,
+          "apps": 108,
+          "hatTricks": 0,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 86,
+        "playmaking": 99,
+        "consistency": 94,
+        "bigGames": 99,
+        "trophies": 94,
+        "efficiency": 87
+      },
+      "friendly": {
+        "apps": 58,
+        "goals": 16,
+        "assists": 21,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 75,
+          "playmaking": 96,
+          "consistency": 85,
+          "bigGames": 82,
+          "trophies": 60,
+          "efficiency": 80
+        }
+      }
+    },
+    "r9": {
+      "id": "r9",
+      "initials": "R9",
+      "number": "#9",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "رونالدو نازاريو",
+      "nameEn": "Ronaldo Nazário (R9)",
+      "countryAr": "البرازيل",
+      "countryEn": "Brazil",
+      "clubAr": "ريال مدريد / إنتر ميلان",
+      "clubEn": "Real Madrid / Inter Milan",
+      "accent": "#fbbf24",
+      "accentDark": "#b45309",
+      "rgb": "251, 191, 36",
+      "ballonDor": 2,
+      "trophies": 18,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 414,
+          "assists": 109,
+          "apps": 616,
+          "hatTricks": 29,
+          "approx": true
+        },
+        "club": {
+          "goals": 352,
+          "assists": 89,
+          "apps": 518,
+          "hatTricks": 26,
+          "approx": true
+        },
+        "international": {
+          "goals": 62,
+          "assists": 20,
+          "apps": 98,
+          "hatTricks": 3,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 99,
+        "playmaking": 88,
+        "consistency": 90,
+        "bigGames": 98,
+        "trophies": 92,
+        "efficiency": 97
+      },
+      "friendly": {
+        "apps": 64,
+        "goals": 42,
+        "assists": 13,
+        "hatTricks": 2,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 94,
+          "playmaking": 80,
+          "consistency": 82,
+          "bigGames": 80,
+          "trophies": 60,
+          "efficiency": 92
+        }
+      }
+    },
+    "salah": {
+      "id": "salah",
+      "initials": "MS",
+      "number": "#11",
+      "unlocked": false,
+      "era": "modern",
+      "nameAr": "محمد صلاح",
+      "nameEn": "Mohamed Salah",
+      "countryAr": "مصر",
+      "countryEn": "Egypt",
+      "clubAr": "ليفربول",
+      "clubEn": "Liverpool",
+      "accent": "#ef4444",
+      "accentDark": "#991b1b",
+      "rgb": "239, 68, 68",
+      "ballonDor": 0,
+      "trophies": 11,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 395,
+          "assists": 195,
+          "apps": 745,
+          "hatTricks": 9,
+          "approx": true
+        },
+        "club": {
+          "goals": 330,
+          "assists": 162,
+          "apps": 635,
+          "hatTricks": 7,
+          "approx": true
+        },
+        "international": {
+          "goals": 65,
+          "assists": 33,
+          "apps": 110,
+          "hatTricks": 2,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 93,
+        "playmaking": 90,
+        "consistency": 94,
+        "bigGames": 88,
+        "trophies": 74,
+        "efficiency": 91
+      },
+      "friendly": {
+        "apps": 44,
+        "goals": 24,
+        "assists": 14,
+        "hatTricks": 1,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 86,
+          "playmaking": 85,
+          "consistency": 84,
+          "bigGames": 76,
+          "trophies": 55,
+          "efficiency": 87
+        }
+      },
+      "group": "active"
+    },
+    "neymar": {
+      "id": "neymar",
+      "initials": "NJ",
+      "number": "#10",
+      "unlocked": false,
+      "era": "modern",
+      "nameAr": "نيمار جونيور",
+      "nameEn": "Neymar Jr",
+      "countryAr": "البرازيل",
+      "countryEn": "Brazil",
+      "clubAr": "سانتوس / الهلال سابقاً",
+      "clubEn": "Santos / ex-Al-Hilal",
+      "accent": "#22d3ee",
+      "accentDark": "#0e7490",
+      "rgb": "34, 211, 238",
+      "ballonDor": 0,
+      "trophies": 29,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 445,
+          "assists": 280,
+          "apps": 735,
+          "hatTricks": 21,
+          "approx": true
+        },
+        "club": {
+          "goals": 366,
+          "assists": 221,
+          "apps": 607,
+          "hatTricks": 17,
+          "approx": true
+        },
+        "international": {
+          "goals": 79,
+          "assists": 59,
+          "apps": 128,
+          "hatTricks": 4,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 89,
+        "playmaking": 96,
+        "consistency": 82,
+        "bigGames": 88,
+        "trophies": 86,
+        "efficiency": 92
+      },
+      "friendly": {
+        "apps": 62,
+        "goals": 46,
+        "assists": 28,
+        "hatTricks": 3,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 90,
+          "playmaking": 93,
+          "consistency": 85,
+          "bigGames": 78,
+          "trophies": 55,
+          "efficiency": 91
+        }
+      },
+      "group": "active"
+    },
+    "benzema": {
+      "id": "benzema",
+      "initials": "KB",
+      "number": "#9",
+      "unlocked": false,
+      "era": "legend",
+      "nameAr": "كريم بنزيما",
+      "nameEn": "Karim Benzema",
+      "countryAr": "فرنسا",
+      "countryEn": "France",
+      "clubAr": "الاتحاد السعودي",
+      "clubEn": "Al-Ittihad",
+      "accent": "#eab308",
+      "accentDark": "#713f12",
+      "rgb": "234, 179, 8",
+      "ballonDor": 1,
+      "trophies": 35,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 505,
+          "assists": 210,
+          "apps": 955,
+          "hatTricks": 17,
+          "approx": true
+        },
+        "club": {
+          "goals": 468,
+          "assists": 190,
+          "apps": 858,
+          "hatTricks": 17,
+          "approx": true
+        },
+        "international": {
+          "goals": 37,
+          "assists": 20,
+          "apps": 97,
+          "hatTricks": 0,
+          "approx": true
+        }
+      },
+      "radar": {
+        "finishing": 93,
+        "playmaking": 90,
+        "consistency": 91,
+        "bigGames": 94,
+        "trophies": 93,
+        "efficiency": 88
+      },
+      "friendly": {
+        "apps": 54,
+        "goals": 27,
+        "assists": 15,
+        "hatTricks": 1,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 84,
+          "playmaking": 86,
+          "consistency": 82,
+          "bigGames": 76,
+          "trophies": 55,
+          "efficiency": 83
+        }
+      },
+      "group": "active"
+    },
+    "pele": {
+      "id": "pele",
+      "initials": "PE",
+      "number": "#10",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "بيليه",
+      "nameEn": "Pelé",
+      "countryAr": "البرازيل",
+      "countryEn": "Brazil",
+      "clubAr": "سانتوس / نيويورك كوزموس",
+      "clubEn": "Santos / NY Cosmos",
+      "accent": "#facc15",
+      "accentDark": "#a16207",
+      "rgb": "250, 204, 21",
+      "ballonDor": 0,
+      "trophies": 37,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 762,
+          "assists": 369,
+          "apps": 831,
+          "hatTricks": 92,
+          "approx": true
+        },
+        "club": {
+          "goals": 685,
+          "assists": 337,
+          "apps": 739,
+          "hatTricks": 85,
+          "approx": true
+        },
+        "international": {
+          "goals": 77,
+          "assists": 32,
+          "apps": 92,
+          "hatTricks": 7,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 99,
+        "playmaking": 95,
+        "consistency": 97,
+        "bigGames": 99,
+        "trophies": 99,
+        "efficiency": 98
+      },
+      "friendly": {
+        "apps": 532,
+        "goals": 521,
+        "assists": 140,
+        "hatTricks": 42,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 97,
+          "playmaking": 90,
+          "consistency": 92,
+          "bigGames": 84,
+          "trophies": 60,
+          "efficiency": 96
+        }
+      }
+    },
+    "maradona": {
+      "id": "maradona",
+      "initials": "DM",
+      "number": "#10",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "دييغو مارادونا",
+      "nameEn": "Diego Maradona",
+      "countryAr": "الأرجنتين",
+      "countryEn": "Argentina",
+      "clubAr": "نابولي / برشلونة",
+      "clubEn": "Napoli / FC Barcelona",
+      "accent": "#38bdf8",
+      "accentDark": "#0284c7",
+      "rgb": "56, 189, 248",
+      "ballonDor": 0,
+      "trophies": 12,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 345,
+          "assists": 225,
+          "apps": 680,
+          "hatTricks": 18,
+          "approx": true
+        },
+        "club": {
+          "goals": 311,
+          "assists": 197,
+          "apps": 589,
+          "hatTricks": 16,
+          "approx": true
+        },
+        "international": {
+          "goals": 34,
+          "assists": 28,
+          "apps": 91,
+          "hatTricks": 2,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 94,
+        "playmaking": 99,
+        "consistency": 93,
+        "bigGames": 99,
+        "trophies": 88,
+        "efficiency": 92
+      },
+      "friendly": {
+        "apps": 44,
+        "goals": 18,
+        "assists": 14,
+        "hatTricks": 1,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 86,
+          "playmaking": 96,
+          "consistency": 84,
+          "bigGames": 80,
+          "trophies": 55,
+          "efficiency": 85
+        }
+      }
+    },
+    "ronaldinho": {
+      "id": "ronaldinho",
+      "initials": "R10",
+      "number": "#10",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "رونالدينيو",
+      "nameEn": "Ronaldinho",
+      "countryAr": "البرازيل",
+      "countryEn": "Brazil",
+      "clubAr": "برشلونة / ميلان",
+      "clubEn": "FC Barcelona / AC Milan",
+      "accent": "#a855f7",
+      "accentDark": "#7e22ce",
+      "rgb": "168, 85, 247",
+      "ballonDor": 1,
+      "trophies": 15,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 269,
+          "assists": 182,
+          "apps": 689,
+          "hatTricks": 12,
+          "approx": true
+        },
+        "club": {
+          "goals": 236,
+          "assists": 153,
+          "apps": 592,
+          "hatTricks": 11,
+          "approx": true
+        },
+        "international": {
+          "goals": 33,
+          "assists": 29,
+          "apps": 97,
+          "hatTricks": 1,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 90,
+        "playmaking": 99,
+        "consistency": 87,
+        "bigGames": 95,
+        "trophies": 93,
+        "efficiency": 89
+      },
+      "friendly": {
+        "apps": 48,
+        "goals": 21,
+        "assists": 17,
+        "hatTricks": 1,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 83,
+          "playmaking": 95,
+          "consistency": 82,
+          "bigGames": 78,
+          "trophies": 55,
+          "efficiency": 84
+        }
+      }
+    },
+    "cruyff": {
+      "id": "cruyff",
+      "initials": "JC",
+      "number": "#14",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "يوهان كرويف",
+      "nameEn": "Johan Cruyff",
+      "countryAr": "هولندا",
+      "countryEn": "Netherlands",
+      "clubAr": "أياكس / برشلونة",
+      "clubEn": "Ajax / FC Barcelona",
+      "accent": "#fb923c",
+      "accentDark": "#c2410c",
+      "rgb": "251, 146, 60",
+      "ballonDor": 3,
+      "trophies": 22,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 402,
+          "assists": 215,
+          "apps": 706,
+          "hatTricks": 26,
+          "approx": true
+        },
+        "club": {
+          "goals": 369,
+          "assists": 203,
+          "apps": 658,
+          "hatTricks": 25,
+          "approx": true
+        },
+        "international": {
+          "goals": 33,
+          "assists": 12,
+          "apps": 48,
+          "hatTricks": 1,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 93,
+        "playmaking": 98,
+        "consistency": 94,
+        "bigGames": 96,
+        "trophies": 94,
+        "efficiency": 93
+      },
+      "friendly": {
+        "apps": 29,
+        "goals": 16,
+        "assists": 9,
+        "hatTricks": 1,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 86,
+          "playmaking": 92,
+          "consistency": 85,
+          "bigGames": 78,
+          "trophies": 55,
+          "efficiency": 87
+        }
+      }
+    },
+    "distefano": {
+      "id": "distefano",
+      "initials": "AD",
+      "number": "#9",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "ألفريدو دي ستيفانو",
+      "nameEn": "Alfredo Di Stéfano",
+      "countryAr": "الأرجنتين / إسبانيا",
+      "countryEn": "Argentina / Spain",
+      "clubAr": "ريال مدريد / ريفر بليت",
+      "clubEn": "Real Madrid / River Plate",
+      "accent": "#e2e8f0",
+      "accentDark": "#475569",
+      "rgb": "226, 232, 240",
+      "ballonDor": 2,
+      "trophies": 24,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 516,
+          "assists": 148,
+          "apps": 704,
+          "hatTricks": 42,
+          "approx": true
+        },
+        "club": {
+          "goals": 487,
+          "assists": 140,
+          "apps": 667,
+          "hatTricks": 40,
+          "approx": true
+        },
+        "international": {
+          "goals": 29,
+          "assists": 8,
+          "apps": 37,
+          "hatTricks": 2,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 97,
+        "playmaking": 93,
+        "consistency": 96,
+        "bigGames": 99,
+        "trophies": 96,
+        "efficiency": 96
+      },
+      "friendly": {
+        "apps": 42,
+        "goals": 31,
+        "assists": 11,
+        "hatTricks": 3,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 91,
+          "playmaking": 86,
+          "consistency": 88,
+          "bigGames": 80,
+          "trophies": 58,
+          "efficiency": 91
+        }
+      }
+    },
+    "beckenbauer": {
+      "id": "beckenbauer",
+      "initials": "FB",
+      "number": "#5",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "فرانز بيكنباور",
+      "nameEn": "Franz Beckenbauer",
+      "countryAr": "ألمانيا",
+      "countryEn": "Germany",
+      "clubAr": "بايرن ميونخ",
+      "clubEn": "Bayern Munich",
+      "accent": "#ef4444",
+      "accentDark": "#991b1b",
+      "rgb": "239, 68, 68",
+      "ballonDor": 2,
+      "trophies": 19,
+      "trophiesApprox": false,
+      "scopes": {
+        "allTime": {
+          "goals": 109,
+          "assists": 89,
+          "apps": 854,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "club": {
+          "goals": 95,
+          "assists": 79,
+          "apps": 751,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "international": {
+          "goals": 14,
+          "assists": 10,
+          "apps": 103,
+          "hatTricks": 0,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 72,
+        "playmaking": 94,
+        "consistency": 97,
+        "bigGames": 99,
+        "trophies": 96,
+        "efficiency": 88
+      },
+      "friendly": {
+        "apps": 55,
+        "goals": 7,
+        "assists": 8,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 68,
+          "playmaking": 89,
+          "consistency": 88,
+          "bigGames": 80,
+          "trophies": 55,
+          "efficiency": 78
+        }
+      }
+    },
+    "maldini": {
+      "id": "maldini",
+      "initials": "PM",
+      "number": "#3",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "باولو مالديني",
+      "nameEn": "Paolo Maldini",
+      "countryAr": "إيطاليا",
+      "countryEn": "Italy",
+      "clubAr": "إيه سي ميلان",
+      "clubEn": "AC Milan",
+      "accent": "#f43f5e",
+      "accentDark": "#9f1239",
+      "rgb": "244, 63, 94",
+      "ballonDor": 0,
+      "trophies": 26,
+      "trophiesApprox": false,
+      "scopes": {
+        "allTime": {
+          "goals": 40,
+          "assists": 47,
+          "apps": 1028,
+          "hatTricks": 0,
+          "approx": false
+        },
+        "club": {
+          "goals": 33,
+          "assists": 43,
+          "apps": 902,
+          "hatTricks": 0,
+          "approx": false
+        },
+        "international": {
+          "goals": 7,
+          "assists": 4,
+          "apps": 126,
+          "hatTricks": 0,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 62,
+        "playmaking": 84,
+        "consistency": 99,
+        "bigGames": 98,
+        "trophies": 97,
+        "efficiency": 86
+      },
+      "friendly": {
+        "apps": 62,
+        "goals": 3,
+        "assists": 4,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 58,
+          "playmaking": 79,
+          "consistency": 91,
+          "bigGames": 80,
+          "trophies": 55,
+          "efficiency": 76
+        }
+      }
+    },
+    "henry": {
+      "id": "henry",
+      "initials": "TH",
+      "number": "#14",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "تييري هنري",
+      "nameEn": "Thierry Henry",
+      "countryAr": "فرنسا",
+      "countryEn": "France",
+      "clubAr": "أرسنال / برشلونة",
+      "clubEn": "Arsenal / FC Barcelona",
+      "accent": "#dc2626",
+      "accentDark": "#7f1d1d",
+      "rgb": "220, 38, 38",
+      "ballonDor": 0,
+      "trophies": 19,
+      "trophiesApprox": false,
+      "scopes": {
+        "allTime": {
+          "goals": 411,
+          "assists": 182,
+          "apps": 917,
+          "hatTricks": 18,
+          "approx": true
+        },
+        "club": {
+          "goals": 360,
+          "assists": 154,
+          "apps": 794,
+          "hatTricks": 18,
+          "approx": true
+        },
+        "international": {
+          "goals": 51,
+          "assists": 28,
+          "apps": 123,
+          "hatTricks": 0,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 96,
+        "playmaking": 92,
+        "consistency": 94,
+        "bigGames": 95,
+        "trophies": 93,
+        "efficiency": 94
+      },
+      "friendly": {
+        "apps": 56,
+        "goals": 22,
+        "assists": 12,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 89,
+          "playmaking": 86,
+          "consistency": 84,
+          "bigGames": 78,
+          "trophies": 55,
+          "efficiency": 87
+        }
+      }
+    },
+    "vanbasten": {
+      "id": "vanbasten",
+      "initials": "MVB",
+      "number": "#9",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "ماركو فان باستن",
+      "nameEn": "Marco van Basten",
+      "countryAr": "هولندا",
+      "countryEn": "Netherlands",
+      "clubAr": "إيه سي ميلان / أياكس",
+      "clubEn": "AC Milan / Ajax",
+      "accent": "#f97316",
+      "accentDark": "#9a3412",
+      "rgb": "249, 115, 22",
+      "ballonDor": 3,
+      "trophies": 19,
+      "trophiesApprox": false,
+      "scopes": {
+        "allTime": {
+          "goals": 301,
+          "assists": 95,
+          "apps": 431,
+          "hatTricks": 23,
+          "approx": true
+        },
+        "club": {
+          "goals": 277,
+          "assists": 87,
+          "apps": 373,
+          "hatTricks": 22,
+          "approx": true
+        },
+        "international": {
+          "goals": 24,
+          "assists": 8,
+          "apps": 58,
+          "hatTricks": 1,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 99,
+        "playmaking": 86,
+        "consistency": 90,
+        "bigGames": 97,
+        "trophies": 93,
+        "efficiency": 97
+      },
+      "friendly": {
+        "apps": 26,
+        "goals": 12,
+        "assists": 5,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 91,
+          "playmaking": 80,
+          "consistency": 82,
+          "bigGames": 76,
+          "trophies": 55,
+          "efficiency": 89
+        }
+      }
+    },
+    "iniesta": {
+      "id": "iniesta",
+      "initials": "AI",
+      "number": "#8",
+      "unlocked": true,
+      "era": "legend",
+      "group": "legend",
+      "nameAr": "أندريس إنييستا",
+      "nameEn": "Andrés Iniesta",
+      "countryAr": "إسبانيا",
+      "countryEn": "Spain",
+      "clubAr": "برشلونة / فيسيل كوبي",
+      "clubEn": "FC Barcelona / Vissel Kobe",
+      "accent": "#0ea5e9",
+      "accentDark": "#0369a1",
+      "rgb": "14, 165, 233",
+      "ballonDor": 0,
+      "trophies": 38,
+      "trophiesApprox": true,
+      "scopes": {
+        "allTime": {
+          "goals": 100,
+          "assists": 168,
+          "apps": 987,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "club": {
+          "goals": 86,
+          "assists": 139,
+          "apps": 856,
+          "hatTricks": 0,
+          "approx": true
+        },
+        "international": {
+          "goals": 14,
+          "assists": 29,
+          "apps": 131,
+          "hatTricks": 0,
+          "approx": false
+        }
+      },
+      "radar": {
+        "finishing": 78,
+        "playmaking": 99,
+        "consistency": 97,
+        "bigGames": 99,
+        "trophies": 99,
+        "efficiency": 89
+      },
+      "friendly": {
+        "apps": 56,
+        "goals": 6,
+        "assists": 16,
+        "hatTricks": 0,
+        "trophies": 0,
+        "ballonDor": 0,
+        "approx": true,
+        "radar": {
+          "finishing": 72,
+          "playmaking": 94,
+          "consistency": 88,
+          "bigGames": 80,
+          "trophies": 58,
+          "efficiency": 81
+        }
+      }
+    }
+  },
+  "clubs": {
+    "real_madrid": {
+      "id": "real_madrid",
+      "initials": "RMA",
+      "unlocked": true,
+      "region": "europe",
+      "founded": 1902,
+      "nameAr": "ريال مدريد",
+      "nameEn": "Real Madrid",
+      "countryAr": "إسبانيا",
+      "countryEn": "Spain",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#e2e8f0",
+      "accentDark": "#64748b",
+      "rgb": "226, 232, 240",
+      "leagueTitles": 36,
+      "continentalTitles": 15,
+      "domesticCups": 20,
+      "superAndOther": 33,
+      "totalTrophies": 104,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 97,
+        "continental": 100,
+        "attack": 95,
+        "defense": 86,
+        "form": 92,
+        "heritage": 100
+      },
+      "awards": {
+        "ballonDor": 12,
+        "continentalTopScorer": 12,
+        "domesticTopScorer": 28,
+        "fifaBest": 7,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 480,
+        "wins": 285,
+        "goalsScored": 1120,
+        "winPct": 59.4,
+        "trophies": 38,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 96,
+          "continental": 82,
+          "attack": 94,
+          "defense": 82,
+          "form": 86,
+          "heritage": 98
+        }
+      }
+    },
+    "barcelona": {
+      "id": "barcelona",
+      "initials": "FCB",
+      "unlocked": true,
+      "region": "europe",
+      "founded": 1899,
+      "nameAr": "برشلونة",
+      "nameEn": "FC Barcelona",
+      "countryAr": "إسبانيا",
+      "countryEn": "Spain",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#3b82f6",
+      "accentDark": "#be123c",
+      "rgb": "59, 130, 246",
+      "leagueTitles": 29,
+      "continentalTitles": 5,
+      "domesticCups": 32,
+      "superAndOther": 35,
+      "totalTrophies": 101,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 95,
+        "continental": 82,
+        "attack": 96,
+        "defense": 82,
+        "form": 93,
+        "heritage": 98
+      },
+      "awards": {
+        "ballonDor": 12,
+        "continentalTopScorer": 9,
+        "domesticTopScorer": 20,
+        "fifaBest": 8,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 465,
+        "wins": 272,
+        "goalsScored": 1095,
+        "winPct": 58.5,
+        "trophies": 35,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 94,
+          "continental": 80,
+          "attack": 95,
+          "defense": 80,
+          "form": 88,
+          "heritage": 96
+        }
+      }
+    },
+    "liverpool": {
+      "id": "liverpool",
+      "initials": "LIV",
+      "unlocked": true,
+      "region": "europe",
+      "founded": 1892,
+      "nameAr": "ليفربول",
+      "nameEn": "Liverpool",
+      "countryAr": "إنجلترا",
+      "countryEn": "England",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#ef4444",
+      "accentDark": "#991b1b",
+      "rgb": "239, 68, 68",
+      "leagueTitles": 20,
+      "continentalTitles": 6,
+      "domesticCups": 18,
+      "superAndOther": 29,
+      "totalTrophies": 73,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 84,
+        "continental": 88,
+        "attack": 90,
+        "defense": 86,
+        "form": 85,
+        "heritage": 95
+      },
+      "awards": {
+        "ballonDor": 1,
+        "continentalTopScorer": 4,
+        "domesticTopScorer": 11,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 410,
+        "wins": 228,
+        "goalsScored": 890,
+        "winPct": 55.6,
+        "trophies": 24,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 84,
+          "continental": 76,
+          "attack": 88,
+          "defense": 80,
+          "form": 86,
+          "heritage": 92
+        }
+      }
+    },
+    "man_city": {
+      "id": "man_city",
+      "initials": "MCI",
+      "unlocked": true,
+      "region": "europe",
+      "founded": 1880,
+      "nameAr": "مانشستر سيتي",
+      "nameEn": "Manchester City",
+      "countryAr": "إنجلترا",
+      "countryEn": "England",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#38bdf8",
+      "accentDark": "#0284c7",
+      "rgb": "56, 189, 248",
+      "leagueTitles": 10,
+      "continentalTitles": 1,
+      "domesticCups": 17,
+      "superAndOther": 10,
+      "totalTrophies": 38,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 68,
+        "continental": 64,
+        "attack": 94,
+        "defense": 89,
+        "form": 90,
+        "heritage": 76
+      },
+      "awards": {
+        "ballonDor": 1,
+        "continentalTopScorer": 2,
+        "domesticTopScorer": 6,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 320,
+        "wins": 176,
+        "goalsScored": 680,
+        "winPct": 55.0,
+        "trophies": 14,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 74,
+          "continental": 72,
+          "attack": 89,
+          "defense": 84,
+          "form": 90,
+          "heritage": 78
+        }
+      }
+    },
+    "bayern": {
+      "id": "bayern",
+      "initials": "FCB",
+      "unlocked": true,
+      "region": "europe",
+      "founded": 1900,
+      "nameAr": "بايرن ميونخ",
+      "nameEn": "Bayern Munich",
+      "countryAr": "ألمانيا",
+      "countryEn": "Germany",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#e11d48",
+      "accentDark": "#881337",
+      "rgb": "225, 29, 72",
+      "leagueTitles": 35,
+      "continentalTitles": 6,
+      "domesticCups": 21,
+      "superAndOther": 24,
+      "totalTrophies": 86,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 92,
+        "continental": 88,
+        "attack": 93,
+        "defense": 85,
+        "form": 91,
+        "heritage": 94
+      },
+      "awards": {
+        "ballonDor": 6,
+        "continentalTopScorer": 6,
+        "domesticTopScorer": 22,
+        "fifaBest": 2,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 430,
+        "wins": 262,
+        "goalsScored": 1080,
+        "winPct": 60.9,
+        "trophies": 26,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 88,
+          "continental": 78,
+          "attack": 93,
+          "defense": 83,
+          "form": 89,
+          "heritage": 94
+        }
+      }
+    },
+    "ac_milan": {
+      "id": "ac_milan",
+      "initials": "ACM",
+      "unlocked": true,
+      "region": "europe",
+      "founded": 1899,
+      "nameAr": "إيه سي ميلان",
+      "nameEn": "AC Milan",
+      "countryAr": "إيطاليا",
+      "countryEn": "Italy",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#f43f5e",
+      "accentDark": "#1e293b",
+      "rgb": "244, 63, 94",
+      "leagueTitles": 19,
+      "continentalTitles": 7,
+      "domesticCups": 5,
+      "superAndOther": 19,
+      "totalTrophies": 50,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 76,
+        "continental": 92,
+        "attack": 80,
+        "defense": 84,
+        "form": 78,
+        "heritage": 96
+      },
+      "awards": {
+        "ballonDor": 8,
+        "continentalTopScorer": 4,
+        "domesticTopScorer": 18,
+        "fifaBest": 2,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 395,
+        "wins": 212,
+        "goalsScored": 790,
+        "winPct": 53.7,
+        "trophies": 29,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 86,
+          "continental": 78,
+          "attack": 82,
+          "defense": 84,
+          "form": 78,
+          "heritage": 95
+        }
+      }
+    },
+    "al_hilal": {
+      "id": "al_hilal",
+      "initials": "HIL",
+      "unlocked": true,
+      "region": "arab",
+      "founded": 1957,
+      "nameAr": "الهلال السعودي",
+      "nameEn": "Al-Hilal",
+      "countryAr": "السعودية",
+      "countryEn": "Saudi Arabia",
+      "confedAr": "آسيا (AFC)",
+      "confedEn": "Asia (AFC)",
+      "accent": "#3b82f6",
+      "accentDark": "#1d4ed8",
+      "rgb": "59, 130, 246",
+      "leagueTitles": 21,
+      "continentalTitles": 4,
+      "domesticCups": 30,
+      "superAndOther": 15,
+      "totalTrophies": 70,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 86,
+        "continental": 80,
+        "attack": 90,
+        "defense": 83,
+        "form": 92,
+        "heritage": 86
+      },
+      "awards": {
+        "ballonDor": 0,
+        "continentalTopScorer": 4,
+        "domesticTopScorer": 10,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 220,
+        "wins": 124,
+        "goalsScored": 430,
+        "winPct": 56.4,
+        "trophies": 12,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 76,
+          "continental": 70,
+          "attack": 84,
+          "defense": 78,
+          "form": 88,
+          "heritage": 85
+        }
+      }
+    },
+    "al_ahly": {
+      "id": "al_ahly",
+      "initials": "AHL",
+      "unlocked": true,
+      "region": "arab",
+      "founded": 1907,
+      "nameAr": "الأهلي المصري",
+      "nameEn": "Al-Ahly SC",
+      "countryAr": "مصر",
+      "countryEn": "Egypt",
+      "confedAr": "أفريقيا (CAF)",
+      "confedEn": "Africa (CAF)",
+      "accent": "#ef4444",
+      "accentDark": "#b91c1c",
+      "rgb": "239, 68, 68",
+      "leagueTitles": 45,
+      "continentalTitles": 12,
+      "domesticCups": 39,
+      "superAndOther": 29,
+      "totalTrophies": 125,
+      "totalApprox": false,
+      "radar": {
+        "trophies": 100,
+        "continental": 96,
+        "attack": 86,
+        "defense": 88,
+        "form": 89,
+        "heritage": 95
+      },
+      "awards": {
+        "ballonDor": 0,
+        "continentalTopScorer": 3,
+        "domesticTopScorer": 14,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 240,
+        "wins": 138,
+        "goalsScored": 445,
+        "winPct": 57.5,
+        "trophies": 15,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 80,
+          "continental": 72,
+          "attack": 82,
+          "defense": 82,
+          "form": 86,
+          "heritage": 90
+        }
+      }
+    },
+    "al_nassr": {
+      "id": "al_nassr",
+      "initials": "NSR",
+      "unlocked": false,
+      "region": "arab",
+      "founded": 1955,
+      "nameAr": "النصر السعودي",
+      "nameEn": "Al-Nassr",
+      "countryAr": "السعودية",
+      "countryEn": "Saudi Arabia",
+      "confedAr": "آسيا (AFC)",
+      "confedEn": "Asia (AFC)",
+      "accent": "#facc15",
+      "accentDark": "#1d4ed8",
+      "rgb": "250, 204, 21",
+      "leagueTitles": 9,
+      "continentalTitles": 0,
+      "domesticCups": 11,
+      "superAndOther": 8,
+      "totalTrophies": 28,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 66,
+        "continental": 58,
+        "attack": 89,
+        "defense": 78,
+        "form": 85,
+        "heritage": 82
+      },
+      "awards": {
+        "ballonDor": 0,
+        "continentalTopScorer": 2,
+        "domesticTopScorer": 9,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 210,
+        "wins": 112,
+        "goalsScored": 390,
+        "winPct": 53.3,
+        "trophies": 9,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 70,
+          "continental": 64,
+          "attack": 85,
+          "defense": 74,
+          "form": 84,
+          "heritage": 82
+        }
+      }
+    },
+    "psg": {
+      "id": "psg",
+      "initials": "PSG",
+      "unlocked": false,
+      "region": "europe",
+      "founded": 1970,
+      "nameAr": "باريس سان جيرمان",
+      "nameEn": "PSG",
+      "countryAr": "فرنسا",
+      "countryEn": "France",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#60a5fa",
+      "accentDark": "#be123c",
+      "rgb": "96, 165, 250",
+      "leagueTitles": 13,
+      "continentalTitles": 1,
+      "domesticCups": 25,
+      "superAndOther": 16,
+      "totalTrophies": 55,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 78,
+        "continental": 74,
+        "attack": 92,
+        "defense": 84,
+        "form": 90,
+        "heritage": 74
+      },
+      "awards": {
+        "ballonDor": 1,
+        "continentalTopScorer": 1,
+        "domesticTopScorer": 15,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 260,
+        "wins": 148,
+        "goalsScored": 540,
+        "winPct": 56.9,
+        "trophies": 13,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 74,
+          "continental": 68,
+          "attack": 88,
+          "defense": 78,
+          "form": 86,
+          "heritage": 78
+        }
+      }
+    },
+    "arsenal": {
+      "id": "arsenal",
+      "initials": "ARS",
+      "unlocked": false,
+      "region": "europe",
+      "founded": 1886,
+      "nameAr": "أرسنال",
+      "nameEn": "Arsenal",
+      "countryAr": "إنجلترا",
+      "countryEn": "England",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#f87171",
+      "accentDark": "#b91c1c",
+      "rgb": "248, 113, 113",
+      "leagueTitles": 13,
+      "continentalTitles": 0,
+      "domesticCups": 16,
+      "superAndOther": 19,
+      "totalTrophies": 48,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 74,
+        "continental": 62,
+        "attack": 88,
+        "defense": 90,
+        "form": 90,
+        "heritage": 90
+      },
+      "awards": {
+        "ballonDor": 0,
+        "continentalTopScorer": 0,
+        "domesticTopScorer": 10,
+        "fifaBest": 0,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 380,
+        "wins": 214,
+        "goalsScored": 790,
+        "winPct": 56.3,
+        "trophies": 20,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 80,
+          "continental": 68,
+          "attack": 86,
+          "defense": 82,
+          "form": 88,
+          "heritage": 90
+        }
+      }
+    },
+    "inter_miami": {
+      "id": "inter_miami",
+      "initials": "MIA",
+      "unlocked": false,
+      "region": "global",
+      "founded": 2018,
+      "nameAr": "إنتر ميامي",
+      "nameEn": "Inter Miami",
+      "countryAr": "الولايات المتحدة",
+      "countryEn": "USA",
+      "confedAr": "كونكاكاف (CONCACAF)",
+      "confedEn": "CONCACAF",
+      "accent": "#f472b6",
+      "accentDark": "#be185d",
+      "rgb": "244, 114, 182",
+      "leagueTitles": 1,
+      "continentalTitles": 0,
+      "domesticCups": 1,
+      "superAndOther": 2,
+      "totalTrophies": 4,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 40,
+        "continental": 44,
+        "attack": 86,
+        "defense": 72,
+        "form": 84,
+        "heritage": 45
+      },
+      "awards": {
+        "ballonDor": 1,
+        "continentalTopScorer": 0,
+        "domesticTopScorer": 1,
+        "fifaBest": 1,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 48,
+        "wins": 24,
+        "goalsScored": 92,
+        "winPct": 50.0,
+        "trophies": 1,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 52,
+          "continental": 50,
+          "attack": 84,
+          "defense": 68,
+          "form": 82,
+          "heritage": 60
+        }
+      }
+    },
+    "juventus": {
+      "id": "juventus",
+      "initials": "JUV",
+      "unlocked": false,
+      "region": "europe",
+      "founded": 1897,
+      "nameAr": "يوفنتوس",
+      "nameEn": "Juventus",
+      "countryAr": "إيطاليا",
+      "countryEn": "Italy",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#cbd5e1",
+      "accentDark": "#334155",
+      "rgb": "203, 213, 225",
+      "leagueTitles": 36,
+      "continentalTitles": 2,
+      "domesticCups": 15,
+      "superAndOther": 18,
+      "totalTrophies": 71,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 88,
+        "continental": 76,
+        "attack": 82,
+        "defense": 90,
+        "form": 80,
+        "heritage": 96
+      },
+      "awards": {
+        "ballonDor": 8,
+        "continentalTopScorer": 2,
+        "domesticTopScorer": 27,
+        "fifaBest": 3,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 405,
+        "wins": 226,
+        "goalsScored": 820,
+        "winPct": 55.8,
+        "trophies": 25,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 86,
+          "continental": 74,
+          "attack": 84,
+          "defense": 86,
+          "form": 82,
+          "heritage": 94
+        }
+      }
+    },
+    "man_utd": {
+      "id": "man_utd",
+      "initials": "MUN",
+      "unlocked": false,
+      "region": "europe",
+      "founded": 1878,
+      "nameAr": "مانشستر يونايتد",
+      "nameEn": "Manchester United",
+      "countryAr": "إنجلترا",
+      "countryEn": "England",
+      "confedAr": "أوروبا (UEFA)",
+      "confedEn": "Europe (UEFA)",
+      "accent": "#dc2626",
+      "accentDark": "#7f1d1d",
+      "rgb": "220, 38, 38",
+      "leagueTitles": 20,
+      "continentalTitles": 3,
+      "domesticCups": 19,
+      "superAndOther": 27,
+      "totalTrophies": 69,
+      "totalApprox": true,
+      "radar": {
+        "trophies": 86,
+        "continental": 80,
+        "attack": 80,
+        "defense": 78,
+        "form": 74,
+        "heritage": 98
+      },
+      "awards": {
+        "ballonDor": 4,
+        "continentalTopScorer": 3,
+        "domesticTopScorer": 9,
+        "fifaBest": 1,
+        "approx": true
+      },
+      "friendly": {
+        "matches": 420,
+        "wins": 236,
+        "goalsScored": 880,
+        "winPct": 56.2,
+        "trophies": 26,
+        "continentalTitles": 0,
+        "leagueTitles": 0,
+        "approx": true,
+        "radar": {
+          "trophies": 86,
+          "continental": 76,
+          "attack": 85,
+          "defense": 79,
+          "form": 78,
+          "heritage": 95
+        }
+      }
+    }
+  },
+  "clubH2H": {
+    "barcelona|real_madrid": {
+      "left": "real_madrid",
+      "leftWins": 107,
+      "draws": 52,
+      "rightWins": 106,
+      "noteAr": "المواجهات الرسمية في الكلاسيكو (265 مباراة، الأهداف 446–442 حتى أكتوبر 2026)",
+      "noteEn": "Official El Clásico meetings (265 matches, goals 446–442 as of Oct 2026)"
+    },
+    "al_ahly|al_hilal": {
+      "left": "al_ahly",
+      "leftWins": 1,
+      "draws": 0,
+      "rightWins": 0,
+      "noteAr": "كأس العالم للأندية 2022 (المركز الثالث): الأهلي 4–0 الهلال",
+      "noteEn": "FIFA Club World Cup 2022 (3rd place): Al-Ahly 4–0 Al-Hilal"
+    },
+    "liverpool|man_city": {
+      "left": "man_city",
+      "leftWins": 2,
+      "draws": 0,
+      "rightWins": 0,
+      "noteAr": "أحدث مواجهتين رسميتين في 2026: فوز مانشستر سيتي 4–0 (كأس الاتحاد) و3–0 (الدوري)",
+      "noteEn": "Two latest official 2026 meetings: Man City won 4–0 (FA Cup) & 3–0 (PL)"
+    }
+  }
+}

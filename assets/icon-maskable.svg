@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="KoraClash Maskable Icon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1124"/>
+      <stop offset="50%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#052e23"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="72%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(96,96) scale(2.5)">
+    <path d="M64 6 L112 24 L106 78 C104 97 86 112 64 122 C42 112 24 97 22 78 L16 24 Z"
+          fill="#0f172a" stroke="url(#ring)" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="64" cy="63" r="24" fill="url(#glow)"/>
+    <g transform="translate(43,64)">
+      <circle r="22" fill="url(#ball)" stroke="#0f172a" stroke-width="2.4"/>
+      <polygon points="-1,-9 8,-4 6,6 -5,8 -10,-1" fill="#0f172a"/>
+      <path d="M-1,-9 L-1,-21 M8,-4 L19,-10 M6,6 L14,17 M-5,8 L-10,19 M-10,-1 L-21,-3" stroke="#0f172a" stroke-width="1.9" fill="none"/>
+    </g>
+    <g transform="translate(85,64)">
+      <circle r="22" fill="url(#ball)" stroke="#0f172a" stroke-width="2.4"/>
+      <polygon points="1,-9 10,-1 5,8 -6,6 -8,-4" fill="#0f172a"/>
+      <path d="M1,-9 L1,-21 M10,-1 L21,-3 M5,8 L10,19 M-6,6 L-14,17 M-8,-4 L-19,-10" stroke="#0f172a" stroke-width="1.9" fill="none"/>
+    </g>
+    <polygon points="64,22 69,48 80,38 71,56 84,63 70,69 78,86 67,74 64,104 60,74 50,86 58,69 44,63 57,56 48,38 59,48"
+             fill="#facc15" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="64,34 67,54 74,47 68,61 75,63 68,66 72,77 65,69 64,90 62,69 56,77 60,66 53,63 60,61 54,47 61,54" fill="#ffffff"/>
+  </g>
+</svg>

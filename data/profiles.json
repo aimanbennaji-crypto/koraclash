@@ -1,0 +1,1325 @@
+{
+  "players": {
+    "messi": {
+      "statusAr": "نشط — إنتر ميامي",
+      "statusEn": "Active — Inter Miami",
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي",
+          "labelEn": "Official Site",
+          "url": "https://messi.com/en/"
+        }
+      ],
+      "timeline": [
+        {
+          "years": "2004–2021",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "الأسطورة التاريخية والهداف الأول",
+          "noteEn": "All-time club legend & record scorer"
+        },
+        {
+          "years": "2021–2023",
+          "clubAr": "باريس سان جيرمان",
+          "clubEn": "Paris Saint-Germain",
+          "noteAr": "لقبان للدوري الفرنسي",
+          "noteEn": "Two Ligue 1 titles"
+        },
+        {
+          "years": "2023–الآن",
+          "clubAr": "إنتر ميامي",
+          "clubEn": "Inter Miami CF",
+          "noteAr": "كأس الدوريات وأفضل لاعب في MLS",
+          "noteEn": "Leagues Cup & consecutive MLS MVP awards"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Lionel_Messi_20180626.jpg/500px-Lionel_Messi_20180626.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    "ronaldo": {
+      "statusAr": "نشط — النصر السعودي",
+      "statusEn": "Active — Al-Nassr",
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي",
+          "labelEn": "Official Site",
+          "url": "https://www.cristianoronaldo.com/"
+        }
+      ],
+      "timeline": [
+        {
+          "years": "2002–2003",
+          "clubAr": "سبورتينغ لشبونة",
+          "clubEn": "Sporting CP",
+          "noteAr": "الانطلاقة الاحترافية في البرتغال",
+          "noteEn": "Senior debut in Portugal"
+        },
+        {
+          "years": "2003–2009",
+          "clubAr": "مانشستر يونايتد",
+          "clubEn": "Manchester United",
+          "noteAr": "أول دوري أبطال وأول كرة ذهبية",
+          "noteEn": "First UCL title & first Ballon d'Or"
+        },
+        {
+          "years": "2009–2018",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "4 ألقاب أبطال أوروبا و450 هدفاً",
+          "noteEn": "4 UCL titles & all-time club top scorer"
+        },
+        {
+          "years": "2018–2021",
+          "clubAr": "يوفنتوس",
+          "clubEn": "Juventus",
+          "noteAr": "لقبان للدوري الإيطالي",
+          "noteEn": "Two Serie A titles"
+        },
+        {
+          "years": "2021–2022",
+          "clubAr": "مانشستر يونايتد",
+          "clubEn": "Manchester United",
+          "noteAr": "عودة ثانية إلى أولد ترافورد",
+          "noteEn": "Second spell at Old Trafford"
+        },
+        {
+          "years": "2023–الآن",
+          "clubAr": "النصر السعودي",
+          "clubEn": "Al-Nassr",
+          "noteAr": "قائد الفريق والهداف التاريخي للمسيرة",
+          "noteEn": "Captain & all-time global goal leader"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Cristiano_Ronaldo_2018.jpg/500px-Cristiano_Ronaldo_2018.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    "mbappe": {
+      "statusAr": "نشط — ريال مدريد",
+      "statusEn": "Active — Real Madrid",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2015–2017",
+          "clubAr": "موناكو",
+          "clubEn": "AS Monaco",
+          "noteAr": "لقب الدوري الفرنسي وسطوع عالمي",
+          "noteEn": "Ligue 1 champion & breakout star"
+        },
+        {
+          "years": "2017–2024",
+          "clubAr": "باريس سان جيرمان",
+          "clubEn": "Paris Saint-Germain",
+          "noteAr": "الهداف التاريخي للنادي",
+          "noteEn": "All-time PSG top scorer"
+        },
+        {
+          "years": "2024–الآن",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "انتقال مجاني تاريخي إلى البرنابيو",
+          "noteEn": "Blockbuster free transfer to Madrid"
+        }
+      ],
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kylian_Mbapp%C3%A9_France.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA 3.0)"
+    },
+    "haaland": {
+      "statusAr": "نشط — مانشستر سيتي",
+      "statusEn": "Active — Manchester City",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2016",
+          "clubAr": "برينه",
+          "clubEn": "Bryne FK",
+          "noteAr": "البداية في النرويج",
+          "noteEn": "First senior minutes in Norway"
+        },
+        {
+          "years": "2017–2018",
+          "clubAr": "مولده",
+          "clubEn": "Molde FK",
+          "noteAr": "تطور تهديفي سريع",
+          "noteEn": "Breakthrough goalscoring years"
+        },
+        {
+          "years": "2019",
+          "clubAr": "ريد بُل سالزبورغ",
+          "clubEn": "Red Bull Salzburg",
+          "noteAr": "تألق لافت في دوري الأبطال",
+          "noteEn": "Explosive Champions League debut"
+        },
+        {
+          "years": "2020–2022",
+          "clubAr": "بوروسيا دورتموند",
+          "clubEn": "Borussia Dortmund",
+          "noteAr": "كأس ألمانيا ومعدل هدف كل مباراة تقريباً",
+          "noteEn": "DFB-Pokal winner at near goal-a-game pace"
+        },
+        {
+          "years": "2022–الآن",
+          "clubAr": "مانشستر سيتي",
+          "clubEn": "Manchester City",
+          "noteAr": "الثلاثية التاريخية والأرقام القياسية",
+          "noteEn": "Historic treble & Premier League records"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Erling_Haaland_2023_%28cropped%29.jpg/500px-Erling_Haaland_2023_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    "yamal": {
+      "statusAr": "نشط — برشلونة",
+      "statusEn": "Active — FC Barcelona",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2023–الآن",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "خريج لا ماسيا وأصغر نجوم يورو 2024",
+          "noteEn": "La Masia graduate & youngest Euro 2024 star"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lamine_Yamal_in_2025_%28cropped%29.jpg/500px-Lamine_Yamal_in_2025_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY 4.0)"
+    },
+    "bellingham": {
+      "statusAr": "نشط — ريال مدريد",
+      "statusEn": "Active — Real Madrid",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2019–2020",
+          "clubAr": "برمنغهام سيتي",
+          "clubEn": "Birmingham City",
+          "noteAr": "أصغر لاعب في تاريخ النادي",
+          "noteEn": "Youngest ever debutant for the club"
+        },
+        {
+          "years": "2020–2023",
+          "clubAr": "بوروسيا دورتموند",
+          "clubEn": "Borussia Dortmund",
+          "noteAr": "أفضل لاعب في البوندسليغا 2023",
+          "noteEn": "Bundesliga Player of the Season 2023"
+        },
+        {
+          "years": "2023–الآن",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "ثنائية الليغا ودوري الأبطال في أول موسم",
+          "noteEn": "La Liga & UCL double in debut season"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190551-2_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Jude_Bellingham_-_240422_190551-2_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA 4.0)"
+    },
+    "zidane": {
+      "statusAr": "معتزل — أسطورة",
+      "statusEn": "Retired Legend — 1998 Ballon d'Or",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1989–1996",
+          "clubAr": "كان / بوردو",
+          "clubEn": "Cannes / Bordeaux",
+          "noteAr": "بروز عالمي في وسط الميدان",
+          "noteEn": "Ligue 1 breakthrough"
+        },
+        {
+          "years": "1996–2001",
+          "clubAr": "يوفنتوس",
+          "clubEn": "Juventus",
+          "noteAr": "لقبان للدوري الإيطالي والكرة الذهبية 1998",
+          "noteEn": "2 Serie A titles & 1998 Ballon d'Or"
+        },
+        {
+          "years": "2001–2006",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "هدف نهائي دوري الأبطال التاريخي 2002",
+          "noteEn": "Iconic 2002 UCL final volley"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg/330px-Zinedine_Zidane_by_Tasnim_03.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "r9": {
+      "statusAr": "معتزل — أسطورة (2× الكرة الذهبية)",
+      "statusEn": "Retired Legend — 2× Ballon d'Or",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1993–1996",
+          "clubAr": "كروزيرو / آيندهوفن",
+          "clubEn": "Cruzeiro / PSV",
+          "noteAr": "انطلاقة تهديفية مذهلة",
+          "noteEn": "Explosive teenage goal machine"
+        },
+        {
+          "years": "1996–2002",
+          "clubAr": "برشلونة / إنتر ميلان",
+          "clubEn": "FC Barcelona / Inter Milan",
+          "noteAr": "الظاهرة في قمة العالم",
+          "noteEn": "Peak R9 & 1997/2002 Ballon d'Or"
+        },
+        {
+          "years": "2002–2007",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "بطل كأس العالم 2002 وحقبة الغالاكتيكوس",
+          "noteEn": "2002 World Cup Golden Boot & Galácticos"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg/330px-12.12.2025_%E2%80%93_Cerim%C3%B4nia_de_lan%C3%A7amento_do_SBT_News_-_54980664160_%28cropped2%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "salah": {
+      "statusAr": "نشط — ليفربول",
+      "statusEn": "Active — Liverpool",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2010–2012",
+          "clubAr": "المقاولون العرب",
+          "clubEn": "Al Mokawloon",
+          "noteAr": "الانطلاقة في مصر",
+          "noteEn": "Senior start in Egypt"
+        },
+        {
+          "years": "2012–2014",
+          "clubAr": "بازل",
+          "clubEn": "FC Basel",
+          "noteAr": "أول تجربة أوروبية ولقبان للدوري",
+          "noteEn": "Two Swiss league titles"
+        },
+        {
+          "years": "2014–2015",
+          "clubAr": "تشيلسي / فيورنتينا",
+          "clubEn": "Chelsea / Fiorentina",
+          "noteAr": "مرحلة الانتقال والإعارة",
+          "noteEn": "Premier League & Serie A spell"
+        },
+        {
+          "years": "2015–2017",
+          "clubAr": "روما",
+          "clubEn": "AS Roma",
+          "noteAr": "تألق هجومي كبير في إيطاليا",
+          "noteEn": "Starred in Serie A"
+        },
+        {
+          "years": "2017–الآن",
+          "clubAr": "ليفربول",
+          "clubEn": "Liverpool",
+          "noteAr": "الملك المصري وأسطورة أنفيلد",
+          "noteEn": "Anfield legend & UCL/PL champion"
+        }
+      ]
+    },
+    "neymar": {
+      "statusAr": "نشط — سانتوس",
+      "statusEn": "Active — Santos",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2009–2013",
+          "clubAr": "سانتوس",
+          "clubEn": "Santos FC",
+          "noteAr": "كأس ليبرتادوريس 2011",
+          "noteEn": "2011 Copa Libertadores winner"
+        },
+        {
+          "years": "2013–2017",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "ثلاثية MSN التاريخية",
+          "noteEn": "Historic MSN treble era"
+        },
+        {
+          "years": "2017–2023",
+          "clubAr": "باريس سان جيرمان",
+          "clubEn": "Paris Saint-Germain",
+          "noteAr": "أغلى صفقة في تاريخ كرة القدم",
+          "noteEn": "World-record transfer"
+        },
+        {
+          "years": "2023–2025",
+          "clubAr": "الهلال السعودي",
+          "clubEn": "Al-Hilal",
+          "noteAr": "تجربة في دوري روشن السعودي",
+          "noteEn": "Saudi Pro League stint"
+        },
+        {
+          "years": "2025–الآن",
+          "clubAr": "سانتوس",
+          "clubEn": "Santos FC",
+          "noteAr": "عودة إلى نادي البدايات",
+          "noteEn": "Return to boyhood club"
+        }
+      ]
+    },
+    "benzema": {
+      "statusAr": "نشط — الاتحاد السعودي",
+      "statusEn": "Active — Al-Ittihad",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2004–2009",
+          "clubAr": "أولمبيك ليون",
+          "clubEn": "Olympique Lyonnais",
+          "noteAr": "4 ألقاب دوري فرنسي متتالية",
+          "noteEn": "4 consecutive Ligue 1 titles"
+        },
+        {
+          "years": "2009–2023",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "5 ألقاب أبطال أوروبا والكرة الذهبية 2022",
+          "noteEn": "5 UCL titles & 2022 Ballon d'Or"
+        },
+        {
+          "years": "2023–الآن",
+          "clubAr": "الاتحاد السعودي",
+          "clubEn": "Al-Ittihad",
+          "noteAr": "قائد الفريق في دوري روشن",
+          "noteEn": "Captain in Saudi Pro League"
+        }
+      ]
+    },
+    "pele": {
+      "statusAr": "أسطورة خالدة — 3× كأس العالم",
+      "statusEn": "All-Time Legend — 3× World Cup Winner",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1956–1974",
+          "clubAr": "سانتوس",
+          "clubEn": "Santos FC",
+          "noteAr": "643 هدفاً رسمياً و6 ألقاب دوري برازيلي",
+          "noteEn": "643 official goals & 6 Brazilian league titles"
+        },
+        {
+          "years": "1975–1977",
+          "clubAr": "نيويورك كوزموس",
+          "clubEn": "New York Cosmos",
+          "noteAr": "أسس شعبية كرة القدم في أمريكا الشمالية",
+          "noteEn": "Globalized soccer in North America"
+        },
+        {
+          "years": "1957–1971",
+          "clubAr": "منتخب البرازيل",
+          "clubEn": "Brazil National Team",
+          "noteAr": "اللاعب الوحيد المتوج بـ 3 كؤوس عالم",
+          "noteEn": "Only player to win 3 FIFA World Cups"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/330px-Pele_con_brasil_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "maradona": {
+      "statusAr": "أسطورة خالدة — كأس العالم 1986",
+      "statusEn": "All-Time Legend — 1986 World Cup Winner",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1976–1981",
+          "clubAr": "أرخنتينوس جونيورز / بوكا",
+          "clubEn": "Argentinos Juniors / Boca",
+          "noteAr": "موهبة استثنائية مبكرة في الأرجنتين",
+          "noteEn": "Electric rise in Argentina"
+        },
+        {
+          "years": "1982–1984",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "كأس ملك إسبانيا وكأس الدوري",
+          "noteEn": "Copa del Rey winner"
+        },
+        {
+          "years": "1984–1991",
+          "clubAr": "نابولي",
+          "clubEn": "SSC Napoli",
+          "noteAr": "لقبان للكالتشيو وكأس الاتحاد الأوروبي",
+          "noteEn": "2 Serie A titles & UEFA Cup icon"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Argentina_celebrando_copa_%28cropped%29.jpg/330px-Argentina_celebrando_copa_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "ronaldinho": {
+      "statusAr": "معتزل — أسطورة (الكرة الذهبية 2005)",
+      "statusEn": "Retired Legend — 2005 Ballon d'Or",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1998–2003",
+          "clubAr": "غريميو / باريس سان جيرمان",
+          "clubEn": "Grêmio / PSG",
+          "noteAr": "موهبة سحرية وبداية أوروبية",
+          "noteEn": "World Cup 2002 winner & Paris flair"
+        },
+        {
+          "years": "2003–2008",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "الكرة الذهبية 2005 ودوري الأبطال 2006",
+          "noteEn": "2005 Ballon d'Or & 2006 UCL champion"
+        },
+        {
+          "years": "2008–2013",
+          "clubAr": "ميلان / أتلتيكو مينيرو",
+          "clubEn": "AC Milan / Atlético Mineiro",
+          "noteAr": "السكوديتو وكأس ليبرتادوريس",
+          "noteEn": "Serie A & Copa Libertadores winner"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg/330px-2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "cruyff": {
+      "statusAr": "أسطورة خالدة — 3× الكرة الذهبية",
+      "statusEn": "All-Time Legend — 3× Ballon d'Or",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1964–1973",
+          "clubAr": "أياكس",
+          "clubEn": "Ajax",
+          "noteAr": "3 ألقاب دوري أبطال متتالية",
+          "noteEn": "3 consecutive European Cups"
+        },
+        {
+          "years": "1973–1978",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "ثورة الكرة الشاملة في إسبانيا",
+          "noteEn": "Transformed Barça with Total Football"
+        },
+        {
+          "years": "1966–1977",
+          "clubAr": "هولندا",
+          "clubEn": "Netherlands",
+          "noteAr": "وصيف مونديال 1974",
+          "noteEn": "Iconic 1974 World Cup captain"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Johan_Cruijff_%281974%29.jpg/330px-Johan_Cruijff_%281974%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "distefano": {
+      "statusAr": "أسطورة خالدة — 5× دوري الأبطال",
+      "statusEn": "All-Time Legend — 5× European Cup Winner",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1945–1953",
+          "clubAr": "ريفر بليت / ميلوناريوس",
+          "clubEn": "River Plate / Millonarios",
+          "noteAr": "هيمنة تهديفية في أمريكا الجنوبية",
+          "noteEn": "Dominant scorer in South America"
+        },
+        {
+          "years": "1953–1964",
+          "clubAr": "ريال مدريد",
+          "clubEn": "Real Madrid",
+          "noteAr": "5 كؤوس أوروبية متتالية وسجل في كل نهائي",
+          "noteEn": "5 straight European Cups, scored in every final"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Alfredo_Di_Stefano_River_Plate.jpg/330px-Alfredo_Di_Stefano_River_Plate.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "beckenbauer": {
+      "statusAr": "أسطورة خالدة — القيصر",
+      "statusEn": "All-Time Legend — Der Kaiser",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1964–1977",
+          "clubAr": "بايرن ميونخ",
+          "clubEn": "Bayern Munich",
+          "noteAr": "3 كؤوس أوروبية متتالية وكرتان ذهبيتان",
+          "noteEn": "3 straight European Cups & 2 Ballon d'Or"
+        },
+        {
+          "years": "1965–1977",
+          "clubAr": "ألمانيا",
+          "clubEn": "West Germany",
+          "noteAr": "بطل يورو 1972 وكأس العالم 1974",
+          "noteEn": "Euro 1972 & 1974 World Cup champion"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Franz_Beckenbauer_%281975%29.jpg/330px-Franz_Beckenbauer_%281975%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "maldini": {
+      "statusAr": "معتزل — أسطورة دفاعية (5× دوري الأبطال)",
+      "statusEn": "Retired Legend — 5× UCL Winner",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1985–2009",
+          "clubAr": "إيه سي ميلان",
+          "clubEn": "AC Milan",
+          "noteAr": "902 مباراة رسمية و26 لقباً مع نادٍ واحد",
+          "noteEn": "902 appearances & 26 trophies, one-club icon"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paolo_Maldini_AC_Milan_Technical_director_2018.jpg/330px-Paolo_Maldini_AC_Milan_Technical_director_2018.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "henry": {
+      "statusAr": "معتزل — أسطورة الدوري الإنجليزي",
+      "statusEn": "Retired Legend — Premier League Icon",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1994–1999",
+          "clubAr": "موناكو / يوفنتوس",
+          "clubEn": "Monaco / Juventus",
+          "noteAr": "بطل العالم 1998",
+          "noteEn": "1998 World Cup winner"
+        },
+        {
+          "years": "1999–2007",
+          "clubAr": "أرسنال",
+          "clubEn": "Arsenal",
+          "noteAr": "الهداف التاريخي وموسم اللاهزيمة",
+          "noteEn": "All-time club scorer & Invincibles champion"
+        },
+        {
+          "years": "2007–2010",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "السداسية التاريخية ودوري الأبطال 2009",
+          "noteEn": "2009 Treble & Champions League winner"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Thierry_Henry_%2851649035951%29_%28cropped%29.jpg/330px-Thierry_Henry_%2851649035951%29_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "vanbasten": {
+      "statusAr": "معتزل — أسطورة (3× الكرة الذهبية)",
+      "statusEn": "Retired Legend — 3× Ballon d'Or",
+      "links": [],
+      "timeline": [
+        {
+          "years": "1981–1987",
+          "clubAr": "أياكس",
+          "clubEn": "Ajax",
+          "noteAr": "هداف هولندا وبطل كأس الكؤوس",
+          "noteEn": "Prolific Eredivisie & UEFA Cup Winners' Cup"
+        },
+        {
+          "years": "1987–1995",
+          "clubAr": "إيه سي ميلان",
+          "clubEn": "AC Milan",
+          "noteAr": "3 كرات ذهبية ويورو 1988 التاريخي",
+          "noteEn": "3 Ballon d'Or & iconic Euro 1988 volley"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Marco_van_Basten_%282%29_%28cropped%29.jpg/330px-Marco_van_Basten_%282%29_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    },
+    "iniesta": {
+      "statusAr": "معتزل — أسطورة خط الوسط (38 لقباً)",
+      "statusEn": "Retired Legend — 2010 World Cup Winner",
+      "links": [],
+      "timeline": [
+        {
+          "years": "2002–2018",
+          "clubAr": "برشلونة",
+          "clubEn": "FC Barcelona",
+          "noteAr": "4 ألقاب أبطال أوروبا و9 ليغا",
+          "noteEn": "4 UCL & 9 La Liga titles"
+        },
+        {
+          "years": "2006–2018",
+          "clubAr": "إسبانيا",
+          "clubEn": "Spain",
+          "noteAr": "صاحب هدف تتويج كأس العالم 2010",
+          "noteEn": "Scored 2010 World Cup winning goal"
+        }
+      ],
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg/330px-Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg",
+      "photoCredit": "Wikimedia Commons (CC BY-SA)"
+    }
+  },
+  "clubs": {
+    "real_madrid": {
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "url": "https://www.realmadrid.com/en-US"
+        }
+      ],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1956,
+            1957,
+            1958,
+            1959,
+            1960,
+            1966,
+            1998,
+            2000,
+            2002,
+            2014,
+            2016,
+            2017,
+            2018,
+            2022,
+            2024
+          ]
+        },
+        {
+          "compAr": "الدوري الإسباني",
+          "compEn": "La Liga",
+          "cat": "league",
+          "years": [
+            1932,
+            1933,
+            1954,
+            1955,
+            1957,
+            1958,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1967,
+            1968,
+            1969,
+            1972,
+            1975,
+            1976,
+            1978,
+            1979,
+            1980,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1995,
+            1997,
+            2001,
+            2003,
+            2007,
+            2008,
+            2012,
+            2017,
+            2020,
+            2022,
+            2024
+          ]
+        },
+        {
+          "compAr": "كأس ملك إسبانيا",
+          "compEn": "Copa del Rey",
+          "cat": "domestic",
+          "years": [
+            1905,
+            1906,
+            1907,
+            1908,
+            1917,
+            1934,
+            1936,
+            1946,
+            1947,
+            1962,
+            1970,
+            1974,
+            1975,
+            1980,
+            1982,
+            1989,
+            1993,
+            2011,
+            2014,
+            2023
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg"
+    },
+    "barcelona": {
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "url": "https://www.fcbarcelona.com/"
+        }
+      ],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1992,
+            2006,
+            2009,
+            2011,
+            2015
+          ]
+        },
+        {
+          "compAr": "الدوري الإسباني",
+          "compEn": "La Liga",
+          "cat": "league",
+          "years": [
+            1929,
+            1945,
+            1948,
+            1949,
+            1952,
+            1953,
+            1959,
+            1960,
+            1974,
+            1985,
+            1991,
+            1992,
+            1993,
+            1994,
+            1998,
+            1999,
+            2005,
+            2006,
+            2009,
+            2010,
+            2011,
+            2013,
+            2015,
+            2016,
+            2018,
+            2019,
+            2023,
+            2025,
+            2026
+          ]
+        },
+        {
+          "compAr": "كأس ملك إسبانيا (أحدث الألقاب)",
+          "compEn": "Copa del Rey (Recent)",
+          "cat": "domestic",
+          "years": [
+            1997,
+            1998,
+            2009,
+            2012,
+            2015,
+            2016,
+            2017,
+            2018,
+            2021,
+            2025
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg"
+    },
+    "liverpool": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1977,
+            1978,
+            1981,
+            1984,
+            2005,
+            2019
+          ]
+        },
+        {
+          "compAr": "الدوري الإنجليزي",
+          "compEn": "English Top Flight / PL",
+          "cat": "league",
+          "years": [
+            1901,
+            1906,
+            1922,
+            1923,
+            1947,
+            1964,
+            1966,
+            1973,
+            1976,
+            1977,
+            1979,
+            1980,
+            1982,
+            1983,
+            1984,
+            1986,
+            1988,
+            1990,
+            2020,
+            2025
+          ]
+        },
+        {
+          "compAr": "كأس الاتحاد الإنجليزي",
+          "compEn": "FA Cup",
+          "cat": "domestic",
+          "years": [
+            1965,
+            1974,
+            1986,
+            1989,
+            1992,
+            2001,
+            2006,
+            2022
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/en/0/0c/Liverpool_FC.svg"
+    },
+    "man_city": {
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "url": "https://www.mancity.com/"
+        }
+      ],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            2023
+          ]
+        },
+        {
+          "compAr": "الدوري الإنجليزي",
+          "compEn": "English Top Flight / PL",
+          "cat": "league",
+          "years": [
+            1937,
+            1968,
+            2012,
+            2014,
+            2018,
+            2019,
+            2021,
+            2022,
+            2023,
+            2024
+          ]
+        },
+        {
+          "compAr": "كأس الاتحاد الإنجليزي",
+          "compEn": "FA Cup",
+          "cat": "domestic",
+          "years": [
+            1904,
+            1934,
+            1956,
+            1969,
+            2011,
+            2019,
+            2023,
+            2026
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg"
+    },
+    "bayern": {
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي (عربي)",
+          "labelEn": "Official Website",
+          "url": "https://fcbayern.com/ar"
+        }
+      ],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1974,
+            1975,
+            1976,
+            2001,
+            2013,
+            2020
+          ]
+        },
+        {
+          "compAr": "الدوري الألماني (أحدث الألقاب)",
+          "compEn": "Bundesliga (Recent)",
+          "cat": "league",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2021,
+            2022,
+            2023,
+            2025,
+            2026
+          ]
+        },
+        {
+          "compAr": "كأس ألمانيا (أحدث الألقاب)",
+          "compEn": "DFB-Pokal (Recent)",
+          "cat": "domestic",
+          "years": [
+            2008,
+            2010,
+            2013,
+            2014,
+            2016,
+            2019,
+            2020,
+            2026
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/commons/8/8d/FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg"
+    },
+    "ac_milan": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1963,
+            1969,
+            1989,
+            1990,
+            1994,
+            2003,
+            2007
+          ]
+        },
+        {
+          "compAr": "الدوري الإيطالي (أحدث الألقاب)",
+          "compEn": "Serie A (Recent)",
+          "cat": "league",
+          "years": [
+            1988,
+            1992,
+            1993,
+            1994,
+            1996,
+            1999,
+            2004,
+            2011,
+            2022
+          ]
+        },
+        {
+          "compAr": "كأس إيطاليا",
+          "compEn": "Coppa Italia",
+          "cat": "domestic",
+          "years": [
+            1967,
+            1972,
+            1973,
+            1977,
+            2003
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Logo_of_AC_Milan.svg"
+    },
+    "al_hilal": {
+      "links": [
+        {
+          "labelAr": "الموقع الرسمي",
+          "labelEn": "Official Website",
+          "url": "https://alhilal.com/en"
+        }
+      ],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال آسيا",
+          "compEn": "AFC Champions League",
+          "cat": "continental",
+          "years": [
+            1991,
+            2000,
+            2019,
+            2021
+          ]
+        },
+        {
+          "compAr": "الدوري السعودي (أحدث الألقاب)",
+          "compEn": "Saudi Pro League (Recent)",
+          "cat": "league",
+          "years": [
+            2008,
+            2010,
+            2011,
+            2017,
+            2018,
+            2020,
+            2021,
+            2022,
+            2024,
+            2026
+          ]
+        },
+        {
+          "compAr": "كأس الملك",
+          "compEn": "King's Cup",
+          "cat": "domestic",
+          "years": [
+            1961,
+            1964,
+            1980,
+            1982,
+            1984,
+            1989,
+            2015,
+            2017,
+            2020,
+            2023,
+            2024
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/commons/5/55/Al_Hilal_SFC_Logo.svg"
+    },
+    "al_ahly": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أفريقيا",
+          "compEn": "CAF Champions League",
+          "cat": "continental",
+          "years": [
+            1982,
+            1987,
+            2001,
+            2005,
+            2006,
+            2008,
+            2012,
+            2013,
+            2020,
+            2021,
+            2023,
+            2024
+          ]
+        },
+        {
+          "compAr": "الدوري المصري (أحدث الألقاب)",
+          "compEn": "Egyptian League (Recent)",
+          "cat": "league",
+          "years": [
+            2014,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020,
+            2023,
+            2024,
+            2025
+          ]
+        },
+        {
+          "compAr": "كأس مصر (أحدث الألقاب)",
+          "compEn": "Egypt Cup (Recent)",
+          "cat": "domestic",
+          "years": [
+            2006,
+            2007,
+            2017,
+            2020,
+            2022,
+            2023
+          ]
+        }
+      ],
+      "crest": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Al-Ahly_SC_Logo_1952.svg"
+    },
+    "al_nassr": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "الدوري السعودي",
+          "compEn": "Saudi Pro League",
+          "cat": "league",
+          "years": [
+            1975,
+            1980,
+            1981,
+            1989,
+            1994,
+            1995,
+            2014,
+            2015,
+            2019
+          ]
+        }
+      ]
+    },
+    "psg": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            2025
+          ]
+        },
+        {
+          "compAr": "الدوري الفرنسي (أحدث الألقاب)",
+          "compEn": "Ligue 1 (Recent)",
+          "cat": "league",
+          "years": [
+            2013,
+            2014,
+            2015,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2023,
+            2024,
+            2025
+          ]
+        }
+      ]
+    },
+    "arsenal": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "الدوري الإنجليزي (أحدث الألقاب)",
+          "compEn": "English League (Recent)",
+          "cat": "league",
+          "years": [
+            1989,
+            1991,
+            1998,
+            2002,
+            2004
+          ]
+        },
+        {
+          "compAr": "كأس الاتحاد الإنجليزي (أحدث الألقاب)",
+          "compEn": "FA Cup (Recent)",
+          "cat": "domestic",
+          "years": [
+            2002,
+            2003,
+            2005,
+            2014,
+            2015,
+            2017,
+            2020
+          ]
+        }
+      ]
+    },
+    "inter_miami": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "كأس الدوريات / درع المشجعين",
+          "compEn": "Leagues Cup / Supporters' Shield",
+          "cat": "other",
+          "years": [
+            2023,
+            2024
+          ]
+        }
+      ]
+    },
+    "juventus": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1985,
+            1996
+          ]
+        },
+        {
+          "compAr": "الدوري الإيطالي (أحدث الألقاب)",
+          "compEn": "Serie A (Recent)",
+          "cat": "league",
+          "years": [
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020
+          ]
+        }
+      ]
+    },
+    "man_utd": {
+      "links": [],
+      "trophies": [
+        {
+          "compAr": "دوري أبطال أوروبا",
+          "compEn": "UEFA Champions League",
+          "cat": "continental",
+          "years": [
+            1968,
+            1999,
+            2008
+          ]
+        },
+        {
+          "compAr": "الدوري الإنجليزي الممتاز",
+          "compEn": "Premier League",
+          "cat": "league",
+          "years": [
+            1993,
+            1994,
+            1996,
+            1997,
+            1999,
+            2000,
+            2001,
+            2003,
+            2007,
+            2008,
+            2009,
+            2011,
+            2013
+          ]
+        }
+      ]
+    }
+  }
+}

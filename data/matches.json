@@ -1,0 +1,66 @@
+{
+  "source": "unconfigured",
+  "liveConfigured": false,
+  "noteAr": "الربط المباشر غير مفعّل بعد — أضف مفتاح API_FOOTBALL_KEY في إعدادات Cloudflare لعرض مباريات اليوم الحقيقية مباشرة.",
+  "noteEn": "Live feed not connected yet — add API_FOOTBALL_KEY in Cloudflare environment secrets to show real today's matches.",
+  "updatedAt": "2026-12-20T22:00:00Z",
+  "matches": [],
+  "demoMatches": [
+    {
+      "id": "demo-1",
+      "leagueAr": "مثال تجريبي — الدوري الإسباني",
+      "leagueEn": "Demo — La Liga",
+      "homeAr": "ريال مدريد",
+      "homeEn": "Real Madrid",
+      "awayAr": "برشلونة",
+      "awayEn": "FC Barcelona",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "statusLabel": "Demo",
+      "kickoffIso": null
+    },
+    {
+      "id": "demo-2",
+      "leagueAr": "مثال تجريبي — الدوري الإنجليزي",
+      "leagueEn": "Demo — Premier League",
+      "homeAr": "مانشستر سيتي",
+      "homeEn": "Manchester City",
+      "awayAr": "ليفربول",
+      "awayEn": "Liverpool",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "statusLabel": "Demo",
+      "kickoffIso": null
+    },
+    {
+      "id": "demo-3",
+      "leagueAr": "مثال تجريبي — دوري روشن السعودي",
+      "leagueEn": "Demo — Saudi Pro League",
+      "homeAr": "الهلال",
+      "homeEn": "Al-Hilal",
+      "awayAr": "النصر",
+      "awayEn": "Al-Nassr",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "statusLabel": "Demo",
+      "kickoffIso": null
+    },
+    {
+      "id": "demo-4",
+      "leagueAr": "مثال تجريبي — الدوري المصري",
+      "leagueEn": "Demo — Egyptian Premier League",
+      "homeAr": "الأهلي المصري",
+      "homeEn": "Al-Ahly SC",
+      "awayAr": "بيراميدز",
+      "awayEn": "Pyramids FC",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "upcoming",
+      "statusLabel": "Demo",
+      "kickoffIso": null
+    }
+  ]
+}

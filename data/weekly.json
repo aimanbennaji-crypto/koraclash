@@ -1,0 +1,95 @@
+{
+  "cycleId": "2026-W51",
+  "titleAr": "التصويت الأسبوعي: من تريد إضافته للمنصة؟",
+  "titleEn": "Weekly Unlock Poll: Who Joins Next?",
+  "endsAt": "2026-12-27T23:59:59Z",
+  "candidates": [
+    { "type": "player", "id": "salah", "labelAr": "محمد صلاح (مصر)", "labelEn": "Mohamed Salah (Egypt)", "seedVotes": 420 },
+    { "type": "player", "id": "zidane", "labelAr": "زين الدين زيدان (فرنسا)", "labelEn": "Zinedine Zidane (France)", "seedVotes": 385 },
+    { "type": "club", "id": "al_nassr", "labelAr": "نادي النصر السعودي", "labelEn": "Al-Nassr FC", "seedVotes": 310 },
+    { "type": "club", "id": "psg", "labelAr": "باريس سان جيرمان", "labelEn": "PSG", "seedVotes": 195 }
+  ],
+  "winnerOfTheWeek": {
+    "nickname": "أبو يوسف / AbuYoussef",
+    "badgeAr": "بطل تحدي الأسبوع",
+    "badgeEn": "Champion of the Week",
+    "achievementAr": "أجاب صح على سؤال التحدي في أقل من 12 ثانية!",
+    "achievementEn": "Nailed the weekly trivia question in under 12 seconds!",
+    "weekLabel": "2026-W50"
+  },
+  "trivia": {
+    "id": "triv-2026-w51",
+    "questionAr": "كم مرة فاز ريال مدريد بدوري أبطال أوروبا حتى نهاية 2026؟",
+    "questionEn": "How many UEFA Champions League titles has Real Madrid won through late 2026?",
+    "options": ["14", "15", "16", "13"],
+    "answerIndex": 1,
+    "explanationAr": "يحمل ريال مدريد الرقم القياسي بـ 15 لقباً في دوري أبطال أوروبا.",
+    "explanationEn": "Real Madrid holds the all-time record with 15 UEFA Champions League titles."
+  },
+  "guessPlayerPool": [
+    {
+      "id": "messi",
+      "answerAr": "ليونيل ميسي",
+      "answerEn": "Lionel Messi",
+      "cluesAr": [
+        "فاز بالكرة الذهبية 8 مرات (رقم قياسي).",
+        "يحمل رقم #10 ويلعب حالياً مع إنتر ميامي.",
+        "سجل 937 هدفاً في مسيرته حتى ديسمبر 2026."
+      ],
+      "cluesEn": [
+        "Won a record 8 Ballon d'Or awards.",
+        "Wears #10 and currently plays for Inter Miami.",
+        "Scored 937 career goals as of Dec 2026."
+      ],
+      "choices": ["messi", "ronaldo", "mbappe", "yamal"]
+    },
+    {
+      "id": "ronaldo",
+      "answerAr": "كريستيانو رونالدو",
+      "answerEn": "Cristiano Ronaldo",
+      "cluesAr": [
+        "الهداف التاريخي لكرة القدم بـ 991 هدفاً (ديسمبر 2026).",
+        "فاز بالكرة الذهبية 5 مرات وسجل 67 هاتريك.",
+        "يمثل منتخب البرتغال ونادي النصر السعودي."
+      ],
+      "cluesEn": [
+        "All-time top scorer with 991 senior goals (Dec 2026).",
+        "5 Ballon d'Or awards and 67 career hat-tricks.",
+        "Represents Portugal and Al-Nassr."
+      ],
+      "choices": ["messi", "ronaldo", "haaland", "benzema"]
+    },
+    {
+      "id": "mbappe",
+      "answerAr": "كيليان مبابي",
+      "answerEn": "Kylian Mbappé",
+      "cluesAr": [
+        "الهداف التاريخي لباريس سان جيرمان ومنتخب فرنسا.",
+        "أصغر لاعب في القرن يصل لـ 400 هدف في مسيرته.",
+        "يلعب حالياً مع ريال مدريد بالقميص #9."
+      ],
+      "cluesEn": [
+        "All-time top scorer for both PSG and France.",
+        "Youngest player this century to hit 400 career goals.",
+        "Currently plays for Real Madrid wearing #9."
+      ],
+      "choices": ["mbappe", "haaland", "bellingham", "salah"]
+    },
+    {
+      "id": "yamal",
+      "answerAr": "لامين يامال",
+      "answerEn": "Lamine Yamal",
+      "cluesAr": [
+        "نجم شاب صاعد في صفوف نادي برشلونة.",
+        "يمثل منتخب إسبانيا ويتميز بصناعة اللعب والمراوغة.",
+        "يرتدي القميص رقم #19."
+      ],
+      "cluesEn": [
+        "Prodigious young winger at FC Barcelona.",
+        "Represents Spain and excels at playmaking & dribbling.",
+        "Wears the #19 shirt."
+      ],
+      "choices": ["yamal", "bellingham", "messi", "neymar"]
+    }
+  ]
+}
