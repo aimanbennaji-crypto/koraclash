@@ -1,5 +1,5 @@
-const CACHE_NAME = 'legendsclash-v11-static-202612';
-const DATA_CACHE = 'legendsclash-v11-data-202612';
+const CACHE_NAME = 'legendsclash-v12-static-202612';
+const DATA_CACHE = 'legendsclash-v12-data-202612';
 const STATIC_ASSETS = [
   './',
   './index.html',

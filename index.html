@@ -470,11 +470,19 @@
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(0,0,0,0.72); backdrop-filter: blur(6px);
       display: none; place-items: center; padding: 16px; z-index: 80;
+      overflow-y: auto; overscroll-behavior: contain;
     }
     .modal-backdrop.open { display: grid; }
     .modal-card {
       width: min(100%, 440px); background: #0d1426; border: 1px solid var(--border-subtle);
       border-radius: 18px; padding: 22px; box-shadow: 0 24px 60px rgba(0,0,0,0.85);
+      max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain;
+    }
+    .hero-arena .scope-bar {
+      margin: 0 auto 14px;
+      justify-content: center;
+      position: relative;
+      z-index: 2;
     }
     .modal-title { font-size: 1.15rem; font-weight: 900; margin-bottom: 8px; }
     .modal-body { font-size: 0.88rem; color: #cbd5e1; line-height: 1.65; margin-bottom: 16px; }
@@ -2136,6 +2144,50 @@
     </div>
   </div>
 
+
+
+  <!-- kora Account & Activity Dashboard Modal (v7) -->
+  <div class="modal-backdrop" id="koraModal" aria-hidden="true" role="dialog" aria-labelledby="koraModalTitle">
+    <div class="modal-card kora-modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="koraModalTitle">⚡ حسابي ونقاط kora</h3>
+          <p class="section-note" id="koraModalSub">نقاط ولاء ومنافسات موسمية غير نقدية (2026-S1)</p>
+        </div>
+        <button type="button" class="modal-close" id="koraModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="kora-tabs" role="tablist">
+        <button type="button" class="kora-tab active" data-ktab="summary" id="kTabSummary">ملخص النقاط</button>
+        <button type="button" class="kora-tab" data-ktab="votes" id="kTabVotes">تصويتاتي</button>
+        <button type="button" class="kora-tab" data-ktab="challenges" id="kTabChallenges">تحدياتي وإجاباتي</button>
+        <button type="button" class="kora-tab" data-ktab="leaderboard" id="kTabLeaderboard">لوحة المتصدرين</button>
+      </div>
+      <div class="modal-body" id="koraModalBody" style="margin-top:12px;"></div>
+    </div>
+  </div>
+
+
+  <!-- Our Vision Modal (v8) -->
+  <div class="modal-backdrop" id="visionModal" aria-hidden="true" role="dialog" aria-labelledby="visionModalTitle">
+    <div class="modal-card vision-modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="vision-badge" id="visionBadge">🚀 رحلتنا نحو القمة</span>
+          <h3 id="visionModalTitle" style="margin-top:6px;">رؤيتنا في ليجندز كلاش</h3>
+        </div>
+        <button type="button" class="modal-close" id="visionModalClose" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body" style="text-align:center;padding:8px 4px;">
+        <p class="vision-body" id="visionBody">انطلقنا بطموح عالمي واضح: أن تصبح ليجندز كلاش المرجع الأول للمعلومات والمقارنات الرياضية التي سيتحدث عنها العالم يوما ما. انضم إلينا في خطواتنا الأولى؛ فالبدايات هي التي لا تتكرر، وموعدنا مع القمة قريب.</p>
+        <p class="vision-sub" id="visionSub">هدفنا الأول عالمياً في عالم الأرقام الرياضية. كن جزءاً من البداية، ولا تكتفِ بالمشاهدة عندما نصل.</p>
+        <div class="vision-cta-wrap">
+          <button type="button" class="btn-primary vision-cta-btn" id="visionCtaBtn">⚡ سجّل وابدأ جمع kora</button>
+        </div>
+        <p class="vision-footnote" id="visionFootnote">تُعد نقاط kora نقاط ولاء ومنافسة مجانية داخل المنصة بلا قيمة نقدية حالياً، ومخصصة للسحوبات الشهرية والمنافسات الموسمية فقط.</p>
+      </div>
+    </div>
+  </div>
+
   <div class="app-shell">
     <!-- Sponsor Slot 1: Slim Top Banner -->
     <aside class="sponsor-slot" id="sponsorTop" aria-label="Sponsored">
@@ -2264,6 +2316,12 @@
 
     <!-- Hero Arena -->
     <section class="hero-arena" id="heroArena">
+      <!-- Scope Bar -->
+    <div class="scope-bar" id="scopeBar">
+      <button type="button" class="scope-btn active" data-scope="allTime" id="scopeAllBtn">المسيرة الكاملة</button>
+      <button type="button" class="scope-btn" data-scope="club" id="scopeClubBtn">الأندية</button>
+      <button type="button" class="scope-btn" data-scope="international" id="scopeIntlBtn">المنتخب</button>
+    </div>
       <div class="arena-grid">
         <div class="contender" id="heroLeft"><div class="skeleton" style="width:120px;height:120px;"></div></div>
         <div class="vs-center">
@@ -2289,12 +2347,6 @@
       <span class="sponsor-badge" id="spClubsBadge">Club Partner</span>
       <span class="sponsor-text" id="spClubsText"></span>
       <a class="sponsor-cta" id="spClubsCta" href="#" target="_blank" rel="noopener noreferrer">Learn More</a>
-    </div>
-    <!-- Scope Bar -->
-    <div class="scope-bar" id="scopeBar">
-      <button type="button" class="scope-btn active" data-scope="allTime" id="scopeAllBtn">المسيرة الكاملة</button>
-      <button type="button" class="scope-btn" data-scope="club" id="scopeClubBtn">الأندية</button>
-      <button type="button" class="scope-btn" data-scope="international" id="scopeIntlBtn">المنتخب</button>
     </div>
 
     <!-- Main Analytics Grid -->
@@ -2472,6 +2524,7 @@
         </select>
         <span id="geoActiveTag" style="color:#fde047;font-weight:700;"></span>
       </div>
+      <div id="footerSocialLinks" style="display:none;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:10px;font-size:0.82rem;font-weight:700;"></div>
     </footer>
   </div>
 
@@ -4661,7 +4714,7 @@
     koraRenderPill();
     koraRenderOnPageLeaderboard();
 
-    document.getElementById('guessOptions')?.addEventListener('click', (ev) => {
+    document.getElementById('guessChoices')?.addEventListener('click', (ev) => {
       const btn = ev.target.closest('button');
       if (!btn || typeof koraAwardPoints !== 'function') return;
       const dKey = (typeof kcTodayKey === 'function') ? kcTodayKey() : new Date().toISOString().slice(0, 10);
@@ -4797,9 +4850,9 @@
       // Vision Modal Text Overrides
       if (cfg.vision) {
         const vt = document.getElementById('visionModalTitle');
-        const vb = document.getElementById('visionModalBody');
-        const vs = document.getElementById('visionModalSub');
-        const vf = document.getElementById('visionModalFoot');
+        const vb = document.getElementById('visionBody');
+        const vs = document.getElementById('visionSub');
+        const vf = document.getElementById('visionFootnote');
         if (vt) vt.textContent = isAr ? (cfg.vision.titleAr || vt.textContent) : (cfg.vision.titleEn || vt.textContent);
         if (vb) vb.textContent = isAr ? (cfg.vision.bodyAr || vb.textContent) : (cfg.vision.bodyEn || vb.textContent);
         if (vs) vs.textContent = isAr ? (cfg.vision.sublineAr || vs.textContent) : (cfg.vision.sublineEn || vs.textContent);
@@ -4891,49 +4944,34 @@
       };
     }
     lcLoadConfig();
+
+    /* v12 Surgical Modal Fix: unified Escape, backdrop click, close buttons & scroll restore */
+    function lcCloseModal(el) {
+      if (!el) return;
+      el.classList.remove('open');
+      el.setAttribute('aria-hidden', 'true');
+      if (!document.querySelector('.modal-backdrop.open')) {
+        document.body.style.overflow = '';
+      }
+    }
+    function lcCloseAllModals() {
+      document.querySelectorAll('.modal-backdrop.open').forEach((m) => {
+        m.classList.remove('open');
+        m.setAttribute('aria-hidden', 'true');
+      });
+      document.body.style.overflow = '';
+    }
+    window.LC_CLOSE_ALL_MODALS = lcCloseAllModals;
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') lcCloseAllModals();
+    });
+    document.addEventListener('click', (e) => {
+      const t = e.target;
+      if (t && t.classList && t.classList.contains('modal-backdrop')) {
+        lcCloseModal(t);
+      }
+    });
 </script>
-
-  <!-- kora Account & Activity Dashboard Modal (v7) -->
-  <div class="modal-backdrop" id="koraModal" aria-hidden="true" role="dialog" aria-labelledby="koraModalTitle">
-    <div class="modal-card kora-modal-card">
-      <div class="modal-head">
-        <div>
-          <h3 id="koraModalTitle">⚡ حسابي ونقاط kora</h3>
-          <p class="section-note" id="koraModalSub">نقاط ولاء ومنافسات موسمية غير نقدية (2026-S1)</p>
-        </div>
-        <button type="button" class="modal-close" id="koraModalClose" aria-label="Close">✕</button>
-      </div>
-      <div class="kora-tabs" role="tablist">
-        <button type="button" class="kora-tab active" data-ktab="summary" id="kTabSummary">ملخص النقاط</button>
-        <button type="button" class="kora-tab" data-ktab="votes" id="kTabVotes">تصويتاتي</button>
-        <button type="button" class="kora-tab" data-ktab="challenges" id="kTabChallenges">تحدياتي وإجاباتي</button>
-        <button type="button" class="kora-tab" data-ktab="leaderboard" id="kTabLeaderboard">لوحة المتصدرين</button>
-      </div>
-      <div class="modal-body" id="koraModalBody" style="margin-top:12px;"></div>
-    </div>
-  </div>
-
-
-  <!-- Our Vision Modal (v8) -->
-  <div class="modal-backdrop" id="visionModal" aria-hidden="true" role="dialog" aria-labelledby="visionModalTitle">
-    <div class="modal-card vision-modal-card">
-      <div class="modal-head">
-        <div>
-          <span class="vision-badge" id="visionBadge">🚀 رحلتنا نحو القمة</span>
-          <h3 id="visionModalTitle" style="margin-top:6px;">رؤيتنا في ليجندز كلاش</h3>
-        </div>
-        <button type="button" class="modal-close" id="visionModalClose" aria-label="Close">✕</button>
-      </div>
-      <div class="modal-body" style="text-align:center;padding:8px 4px;">
-        <p class="vision-body" id="visionBody">انطلقنا بطموح عالمي واضح: أن تصبح ليجندز كلاش المرجع الأول للمعلومات والمقارنات الرياضية التي سيتحدث عنها العالم يوما ما. انضم إلينا في خطواتنا الأولى؛ فالبدايات هي التي لا تتكرر، وموعدنا مع القمة قريب.</p>
-        <p class="vision-sub" id="visionSub">هدفنا الأول عالمياً في عالم الأرقام الرياضية. كن جزءاً من البداية، ولا تكتفِ بالمشاهدة عندما نصل.</p>
-        <div class="vision-cta-wrap">
-          <button type="button" class="btn-primary vision-cta-btn" id="visionCtaBtn">⚡ سجّل وابدأ جمع kora</button>
-        </div>
-        <p class="vision-footnote" id="visionFootnote">تُعد نقاط kora نقاط ولاء ومنافسة مجانية داخل المنصة بلا قيمة نقدية حالياً، ومخصصة للسحوبات الشهرية والمنافسات الموسمية فقط.</p>
-      </div>
-    </div>
-  </div>
 
 </body>
 </html>
